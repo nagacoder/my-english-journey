@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12 tense Bahasa Inggris</title>
+<meta name="claude:search" content="Interactive guide to the 12 English tenses, explained in Indonesian. An overview grid shows each tense with its formula, a small timeline and an example; clicking a card opens a detail page with an animated timeline, positive, negative and question formulas, a sentence builder, usage examples with translations, common mistakes and IELTS tips. Extra tabs compare confusing tense pairs and offer an 18-question quiz. Similar to a grammar cheat sheet or tense chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131417);--ink:light-dark(#17171a,#ecebe7);--mute:light-dark(#5a5c63,#a4a7af);--line:light-dark(#e5e2da,#2d2f35);--soft:light-dark(#f5f4f0,#1b1d21);--hl:light-dark(#fff0a0,#3b3620);--c1:light-dark(#0a72b0,#5cc4ff);--c2:light-dark(#bb1572,#ff72bf);--c3:light-dark(#4c41c9,#aaa2ff);--c4:light-dark(#157e48,#55d58b);--bad:light-dark(#c22525,#ff8080);--good:light-dark(#16803c,#5cd88c);--ac:var(--c1);--fh:'Space Grotesk',system-ui,sans-serif;--fm:'JetBrains Mono',ui-monospace,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--fh);line-height:1.1;margin:0;font-weight:600}a{color:inherit}button,select,input{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,4vw,env(safe-area-inset-left,0px));padding-right:max(16px,4vw,env(safe-area-inset-right,0px))}
+.scroll{overflow-x:auto}.scroll a{flex:none}[hidden]{display:none!important}:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.a-simple{--ac:var(--c1)}.a-cont{--ac:var(--c2)}.a-perf{--ac:var(--c3)}.a-pc{--ac:var(--c4)}
+.tk{font:500 .88em var(--fm);padding:1px 6px;border-radius:6px;white-space:nowrap;display:inline-block;line-height:1.5}.tk.s{background:var(--soft);border:1px solid var(--line)}.tk.a{color:var(--ac);background:color-mix(in srgb,var(--ac) 13%,transparent);font-weight:600}.tk.v{font-weight:600;text-decoration:underline 2px var(--ac);text-underline-offset:4px}.tk.n{color:var(--bad);font-weight:600}.tk.o{color:var(--mute)}
+.fm{line-height:2}.fm i{font-style:normal;color:var(--mute);margin:0 4px}.ex b{color:var(--ac);font-weight:700}
+.tl{display:block;width:100%;overflow:visible}.tl .ax,.tl .now{stroke:var(--ink);stroke-width:2}.tl .axh,.tl .dot{fill:var(--ink)}.tl text{font:500 12.5px Inter,system-ui,sans-serif;fill:var(--mute)}.tl .lb{fill:var(--ink);font-weight:600}.tl .lbc{fill:var(--ac);font-weight:600}
+.tl .ref{stroke:var(--mute);stroke-width:1.5;stroke-dasharray:4 4}.tl .rfm{fill:var(--mute)}.tl .bar{stroke:var(--ac);stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}.tl .bard{stroke:var(--ac);stroke-dasharray:3 6;stroke-linecap:round;opacity:.75}.tl .flow{stroke:var(--bg);opacity:.55;stroke-width:3;stroke-dasharray:2 10;stroke-linecap:round;animation:flow 1.2s linear infinite}
+.tl .xm{stroke:var(--ac);stroke-width:3.2;stroke-linecap:round;fill:none}.tl .xk{stroke:var(--ink)}.tl .xs{stroke:var(--ac);stroke-width:2.4;stroke-linecap:round}.tl .rg{fill:color-mix(in srgb,var(--ac) 10%,transparent);stroke:var(--ac);stroke-width:1.5;stroke-dasharray:5 4}.tl .arr{stroke:var(--mute);stroke-width:1.8;stroke-dasharray:5 4}.tl .arh{fill:var(--mute)}
+.tl.anim .bar{animation:grow .9s ease-out both}.tl.anim .pop{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.3,1.6,.6,1) both;animation-delay:var(--d,0s)}.tl.anim .fade{animation:fade .6s ease-out both;animation-delay:var(--d,0s)}
+@keyframes grow{from{stroke-dashoffset:1}}@keyframes pop{from{transform:scale(0);opacity:0}}@keyframes fade{from{opacity:0}}@keyframes flow{to{stroke-dashoffset:-12}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--hl);padding-block:clamp(22px,3.5vw,40px) clamp(18px,2.5vw,28px)}
+.top h1{font-size:clamp(32px,5vw,50px);font-weight:700;letter-spacing:-.01em}
+.top p{max-width:70ch;margin:.6em 0 0;font-size:16.5px}
+.tabs{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:2px}
+.tabs a{padding:0 14px;min-height:48px;display:flex;align-items:center;text-decoration:none;font-weight:600;color:var(--mute);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs a:hover{color:var(--ink)}.tabs a[aria-current]{color:var(--ink);border-color:var(--ink)}
+@media(max-width:480px){.tabs .wrap{gap:0}.tabs a{padding:0 9px;font-size:15px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <h1>12 Tense Bahasa Inggris</h1>
+    <p>Setiap tense adalah gabungan <b>waktu</b> (past, present, future) dan <b>aspek</b> (simple, continuous, perfect, perfect continuous). Klik kartu mana saja untuk melihat rumus lengkap, timeline beranimasi, contoh, dan latihan membuat kalimat.</p>
+  </div>
+</header>
+<nav class="tabs" aria-label="Halaman">
+  <div class="wrap scroll">
+    <a href="#ringkasan" data-tab="ringkasan">Ringkasan</a>
+    <a href="#present-simple" data-tab="detail" id="tab-detail">Detail</a>
+    <a href="#bandingkan" data-tab="bandingkan">Bandingkan</a>
+    <a href="#latihan" data-tab="latihan">Latihan</a>
+  </div>
+</nav>
+
+<main>
+<style>
+.view{padding-block:clamp(20px,3vw,34px) 64px}
+.keys{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14.5px;color:var(--mute);margin-bottom:10px}
+.keys .tk{margin-right:4px}
+#grid{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.gh{display:none}.gh h3{font-size:24px}.gh p{margin:3px 0 0;font-size:13.5px;color:var(--mute)}
+.rh{grid-column:1/-1;padding:22px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
+.rh h3{font-size:23px;color:var(--ac)}.rh .fm{font-size:14px}.rh p{margin:0;color:var(--mute);font-size:14.5px;flex-basis:100%}
+@media(min-width:640px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1040px){#grid{grid-template-columns:184px repeat(3,minmax(0,1fr));gap:14px}.gh{display:block;padding:8px 4px 0}.rh{grid-column:auto;display:block;padding:14px 6px 0 0}.rh .fm{margin:8px 0 6px}}
+.card{display:flex;flex-direction:column;gap:6px;padding:14px 16px 14px;border:1px solid color-mix(in srgb,var(--ac) 28%,var(--line));border-radius:14px;background:color-mix(in srgb,var(--ac) 6%,var(--bg));text-decoration:none;transition:transform .15s,border-color .15s}
+.card:hover{border-color:var(--ac);transform:translateY(-2px)}
+.card .t{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.card h4{font-size:19px}.card .tm{font-size:13px;color:var(--mute);white-space:nowrap}
+.card .nk{font-size:14px;color:var(--mute);margin:0}.card .fm{font-size:14.5px}.card .ex{margin:0;font-size:15px}
+.card .go{font-size:13.5px;font-weight:600;color:var(--ac);margin-top:auto;padding-top:4px}
+.tl.mini{height:68px}
+.leg{margin-top:40px}.leg h3,.fix h3{font-size:22px}
+.legl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 24px;margin-top:14px}
+.legl div{display:flex;gap:12px;align-items:center;font-size:14.5px}.legl svg{flex:none;width:56px;height:30px}
+.fix{margin-top:40px;padding:22px clamp(16px,3vw,28px);background:var(--soft);border-radius:16px}
+.fix>p{margin:6px 0 0;color:var(--mute)}.fix ol{margin:12px 0 0;padding-left:1.3em}.fix li{margin:8px 0;max-width:90ch}
+.fix s{color:var(--bad)}.fix ins{text-decoration:none;color:var(--good);font-weight:600}
+</style>
+<section id="v-ringkasan" class="view">
+  <div class="wrap">
+    <div class="keys" aria-label="Kunci rumus">
+      <span><span class="tk s">S</span>subjek</span>
+      <span><span class="tk v">V1</span>bentuk dasar: study, write</span>
+      <span><span class="tk v">V2</span>bentuk lampau: studied, wrote</span>
+      <span><span class="tk v">V3</span>past participle: studied, written</span>
+      <span><span class="tk v">V-ing</span>studying, writing</span>
+    </div>
+    <div id="grid"></div>
+
+    <div class="leg">
+      <h3>Cara membaca timeline</h3>
+      <div class="legl">
+        <div><svg viewBox="0 0 56 30" aria-hidden="true"><line x1="2" y1="25" x2="54" y2="25" style="stroke:var(--ink)" stroke-width="1.5"/><path d="M23 7l10 10M33 7l-10 10" style="stroke:var(--c1)" stroke-width="3" stroke-linecap="round"/></svg>Satu kejadian di satu titik waktu</div>
+        <div><svg viewBox="0 0 56 30" aria-hidden="true"><line x1="2" y1="25" x2="54" y2="25" style="stroke:var(--ink)" stroke-width="1.5"/><line x1="10" y1="12" x2="46" y2="12" style="stroke:var(--c2)" stroke-width="10" stroke-linecap="round"/></svg>Aksi yang sedang / terus berlangsung</div>
+        <div><svg viewBox="0 0 56 30" aria-hidden="true"><line x1="2" y1="25" x2="54" y2="25" style="stroke:var(--ink)" stroke-width="1.5"/><rect x="6" y="3" width="44" height="18" rx="9" style="fill:none;stroke:var(--c3)" stroke-width="1.5" stroke-dasharray="4 3"/></svg>Terjadi kapan saja di rentang ini</div>
+        <div><svg viewBox="0 0 56 30" aria-hidden="true"><line x1="2" y1="25" x2="54" y2="25" style="stroke:var(--ink)" stroke-width="1.5"/><line x1="28" y1="2" x2="28" y2="25" style="stroke:var(--mute)" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M28 20l5 5-5 5-5-5z" style="fill:var(--mute)"/></svg>Titik acuan: kejadian lain yang jadi patokan</div>
+        <div><svg viewBox="0 0 56 30" aria-hidden="true"><line x1="2" y1="25" x2="54" y2="25" style="stroke:var(--ink)" stroke-width="1.5"/><line x1="28" y1="4" x2="28" y2="29" style="stroke:var(--ink)" stroke-width="2"/></svg>Now: saat kita berbicara</div>
+      </div>
+    </div>
+
+    <div class="fix">
+      <h3>Koreksi dari grafik asli</h3>
+      <p>Grafik yang jadi dasar halaman ini punya beberapa kesalahan. Versi di halaman ini sudah diperbaiki:</p>
+      <ol>
+        <li><b>Present Continuous</b>: contohnya <s>You study English. She studies English.</s> adalah Simple Present. Yang benar: <ins>You are studying English. She is studying English.</ins></li>
+        <li>Kotak kanan paling bawah berjudul <s>Past Perfect Continuous</s>, padahal isinya <ins>Future Perfect Continuous</ins>.</li>
+        <li><b>Simple Future</b>: <s>You are are going to study</s> → <ins>You are going to study</ins> (salah ketik).</li>
+        <li><b>Simple Present</b>: tambahan -s/-es hanya untuk orang ketiga <b>tunggal</b> (he, she, it), bukan untuk they.</li>
+        <li><b>Past Perfect</b>: <s>before you come to class</s> → <ins>before you came to class</ins> (kejadian kedua juga di masa lalu).</li>
+        <li><b>Future Perfect</b>: <s>for two years at some time in 2012</s> — 2012 sudah lewat. Contoh yang tepat: <ins>By 2028, you will have studied English for two years.</ins></li>
+        <li><b>Present Perfect Continuous</b>: <s>and you have continue studying english</s> → <ins>and you are still studying English.</ins></li>
+        <li>Rumus perfect ditulis “verb + ed / past participle”. Lebih tepat <b>V3 (past participle)</b>, karena banyak kata kerja tidak beraturan: gone, written, eaten.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.pick{display:flex;gap:8px;padding-bottom:8px;margin-bottom:24px}
+.pick a{padding:0 14px;min-height:44px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:14px;font-weight:600;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.pick a::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ac)}
+.pick a[aria-current]{background:var(--ac);color:var(--bg);border-color:var(--ac)}.pick a[aria-current]::before{background:var(--bg)}
+.hero{display:grid;gap:22px 40px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.hero h2{font-size:clamp(34px,5vw,52px);font-weight:700;letter-spacing:-.01em}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.chip{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+.chip.c{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+.nick{font:600 20px/1.25 var(--fh);color:var(--ac);margin:0 0 8px}.gist{font-size:17.5px;margin:0;max-width:60ch}
+.tlbox{border:1px solid color-mix(in srgb,var(--ac) 30%,var(--line));border-radius:18px;padding:14px 16px 14px;background:color-mix(in srgb,var(--ac) 5%,var(--bg))}
+.tlbox .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:4px}
+.tlbox .cap{font-size:14.5px;color:var(--mute);margin:6px 0 0}.tl.big,.tl.cmp{height:168px}
+.btn{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600;cursor:pointer}.btn:hover{border-color:var(--ac)}
+.sec{margin-top:44px}.sec h3{font-size:25px;margin-bottom:14px}
+.frow{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 12px;padding:10px 0;border-top:1px solid var(--line);align-items:baseline}
+.frow>span:first-child{font-weight:600;font-size:14.5px;color:var(--mute)}.frm .fm{font-size:15.5px}
+.f2h{font-size:18px;margin:26px 0 6px}
+@media(max-width:520px){.frow{grid-template-columns:minmax(0,1fr)}}
+.bld{border:1px solid var(--line);border-radius:18px;padding:16px;background:var(--soft)}
+.bc{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end}
+.bc label{display:flex;flex-direction:column;font-size:13.5px;font-weight:600;color:var(--mute);gap:4px}
+.bc select{font-size:16px;min-height:44px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg)}
+.bc .ck{flex-direction:row;align-items:center;gap:8px;min-height:44px;color:var(--ink);font-weight:500;font-size:15px;cursor:pointer}
+.bc .ck input{width:20px;height:20px;accent-color:var(--ac);margin:0}
+.bo{margin-top:14px;display:grid;gap:8px}
+.bo>div{display:grid;grid-template-columns:2.3em minmax(0,1fr);gap:8px;align-items:baseline;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:17px}
+.bo .k{font:600 15px var(--fm);color:var(--mute)}.hint{font-size:14px;color:var(--mute);margin:10px 0 0}
+.w.s{font-weight:600}.w.a{color:var(--ac);font-weight:700}.w.n{color:var(--bad);font-weight:700}.w.v{font-weight:700;text-decoration:underline 2px var(--ac);text-underline-offset:4px}.w.t{color:var(--mute);font-style:italic}
+.uses{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}@media(min-width:760px){.uses{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.use{border:1px solid var(--line);border-radius:16px;padding:16px 18px}.use h4{font-size:18px}.use .d{color:var(--mute);font-size:14.5px;margin:5px 0 0}
+.use ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:10px}.use .en{font-size:16.5px}.use .id{font-size:14.5px;color:var(--mute)}
+.two{display:grid;gap:8px 36px;grid-template-columns:minmax(0,1fr)}@media(min-width:860px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sig{display:flex;flex-wrap:wrap;gap:8px}.sig span{padding:6px 12px;border-radius:999px;background:var(--hl);font-size:14.5px;font-weight:500}
+.ielts{border-radius:16px;padding:16px 18px;background:color-mix(in srgb,var(--ac) 9%,var(--bg));border:1px solid color-mix(in srgb,var(--ac) 30%,var(--line))}
+.errs{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}@media(min-width:860px){.errs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.err{border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:grid;gap:3px}
+.err .w0{color:var(--bad)}.err .w0 s{text-decoration-thickness:1.5px}.err .w1{color:var(--good);font-weight:600}.err .y{font-size:14.5px;color:var(--mute)}
+.note ul{margin:0;padding-left:1.2em;display:grid;gap:6px;max-width:80ch}
+.rel{display:flex;flex-wrap:wrap;gap:10px}
+.rel a{display:flex;flex-direction:column;flex:1 1 220px;padding:12px 16px;border-radius:14px;border:1px solid color-mix(in srgb,var(--ac) 30%,var(--line));text-decoration:none}
+.rel strong{color:var(--ac)}.rel span{font-size:14px;color:var(--mute)}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:48px;border-top:1px solid var(--line);padding-top:18px}
+.pn a{text-decoration:none;font:600 18px var(--fh);min-height:44px;display:flex;flex-direction:column}.pn small{color:var(--mute);font:500 13.5px Inter,sans-serif}
+</style>
+<section id="v-detail" class="view" hidden>
+  <div class="wrap">
+    <nav class="pick scroll" id="pick" aria-label="Pilih tense"></nav>
+    <div id="det"></div>
+  </div>
+</section>
+
+<style>
+.intro h2{font-size:clamp(28px,4vw,40px)}.intro p{margin:8px 0 0;color:var(--mute);max-width:70ch}
+.cmp{display:grid;gap:22px;margin-top:24px}
+.pair{border:1px solid var(--line);border-radius:20px;padding:20px clamp(14px,2.5vw,24px)}
+.pair>h3{font-size:22px}.pair>p{margin:6px 0 16px;font-size:16px}
+.sides{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}@media(min-width:760px){.sides{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.side{border-radius:16px;padding:14px 16px;background:color-mix(in srgb,var(--ac) 6%,var(--bg));border:1px solid color-mix(in srgb,var(--ac) 25%,var(--line))}
+.side h4{font-size:18px}.side h4 a{color:var(--ac);text-decoration:none}
+.side .en{font-size:17px;margin:8px 0 2px}.side .id{font-size:14.5px;color:var(--mute);margin:0}
+</style>
+<section id="v-bandingkan" class="view" hidden>
+  <div class="wrap">
+    <div class="intro">
+      <h2>Tense yang sering tertukar</h2>
+      <p>Pasangan ini sering membingungkan karena dalam bahasa Indonesia artinya bisa sama. Lihat timeline-nya berdampingan, lalu baca contohnya.</p>
+    </div>
+    <div class="cmp" id="cmp"></div>
+  </div>
+</section>
+
+<style>
+.qhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;justify-content:space-between;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line)}
+@media(min-width:700px){.qhead{position:sticky;top:48px;z-index:5}}
+.qhead h2{font-size:clamp(28px,4vw,40px)}#score{font-weight:600;margin:0}#score b{font:700 24px var(--fh)}
+.qs{display:grid;gap:14px;margin-top:18px;grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.qs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.q{border:1px solid var(--line);border-radius:16px;padding:16px 18px}.q .qn{font-size:13.5px;color:var(--mute);font-weight:600}
+.q .qq{font-size:18.5px;margin:6px 0 14px}.bl{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--ink);text-align:center;font-weight:700;padding:0 4px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{min-height:44px;padding:8px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;font-size:16px}
+.opts button:hover:not(:disabled){border-color:var(--ink)}.opts button:disabled{cursor:default;color:inherit}
+.opts .ok{border-color:var(--good);background:color-mix(in srgb,var(--good) 14%,var(--bg));font-weight:700}
+.opts .no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--bg));text-decoration:line-through}
+.fb{margin:12px 0 0;font-size:15px}.fb.good strong{color:var(--good)}.fb.bad strong{color:var(--bad)}.fb a{font-weight:600;white-space:nowrap}
+</style>
+<section id="v-latihan" class="view" hidden>
+  <div class="wrap">
+    <div class="qhead">
+      <h2>Latihan</h2>
+      <p id="score"></p>
+      <button class="btn" id="qreset" type="button">Ulangi dari awal</button>
+    </div>
+    <div class="qs" id="quiz"></div>
+  </div>
+</section>
+</main>
+
+<script>
+{
+const ASP={
+  simple:{n:'Simple',k:'a-simple',p:['V1','V2','will + V1'],m:'Utuh: kebiasaan, fakta, atau satu kejadian yang selesai.'},
+  cont:{n:'Continuous',k:'a-cont',p:['be + V-ing'],m:'Sedang berlangsung pada suatu titik waktu.'},
+  perf:{n:'Perfect',k:'a-perf',p:['have + V3'],m:'Sudah selesai sebelum titik acuan.'},
+  pc:{n:'Perfect Continuous',k:'a-pc',p:['have + been + V-ing'],m:'Durasi sebuah aksi sampai titik acuan.'}
+};
+const TIME={
+  past:{n:'Past',i:'Lampau',x:'kata bantu: was/were, had, did'},
+  present:{n:'Present',i:'Sekarang',x:'kata bantu: am/is/are, have/has, do/does'},
+  future:{n:'Future',i:'Akan datang',x:'kata bantu: will + bentuk dasar'}
+};
+
+const T=[
+{id:'past-simple',name:'Simple Past',alt:'Past Simple',time:'past',asp:'simple',nick:'Selesai di masa lalu',
+ gist:'Untuk kejadian yang sudah selesai pada waktu tertentu di masa lalu. Waktunya disebut atau jelas dari konteks, dan kejadiannya sudah tidak berlanjut sampai sekarang.',
+ f:{pos:'S + V2',neg:'S + did + not + V1',q:'Did + S + V1?',short:'Yes, S + did. · No, S + didn’t.'},
+ f2:{h:'Dengan to be (kalimat nominal)',pos:'S + was/were + adj/noun/ket.',neg:'S + was/were + not + adj/noun/ket.',q:'Was/Were + S + adj/noun/ket.?'},
+ tl:[{t:'x',at:26,s:'yesterday'}],
+ cap:'Satu tanda × di kiri garis Now: terjadi di satu titik, sudah selesai, dan titik waktunya diketahui.',
+ ex0:'I [studied] English yesterday.',
+ uses:[
+  {h:'Tindakan selesai di waktu tertentu',d:'Waktunya disebut (yesterday, in 2020, last week) atau sudah jelas dari konteks.',ex:[['I [moved] to Singapore in January.','Saya pindah ke Singapura bulan Januari.'],['She [didn’t come] to the meeting yesterday.','Dia tidak datang ke rapat kemarin.']]},
+  {h:'Rangkaian kejadian (bercerita)',d:'Beberapa aksi yang terjadi berurutan, seperti dalam cerita.',ex:[['I [woke up], [took] a shower and [caught] the MRT.','Saya bangun, mandi, lalu naik MRT.']]},
+  {h:'Kebiasaan di masa lalu',d:'Sesuatu yang dulu sering dilakukan, sekarang tidak lagi. Bisa juga memakai used to.',ex:[['When I was a kid, I [played] football every afternoon.','Waktu kecil, saya main bola setiap sore.'],['I [used to live] in Jakarta.','Saya dulu tinggal di Jakarta.']]},
+  {h:'Durasi yang sudah berakhir',d:'Lamanya kejadian yang sekarang sudah selesai.',ex:[['I [worked] at that company for five years.','Saya bekerja di perusahaan itu selama lima tahun (sekarang sudah tidak).']]}
+ ],
+ sig:['yesterday','last night / week / year','… ago','in 2019','when I was …','just now','the other day'],
+ err:[['I didn’t went to work.','I didn’t go to work.','Setelah did / didn’t pakai V1. Bentuk lampaunya sudah dibawa oleh did.'],['Did you saw the email?','Did you see the email?','Sama: Did + S + V1.'],['I have visited Bali last year.','I visited Bali last year.','Ada waktu spesifik yang sudah lewat (last year) → Simple Past, bukan Present Perfect.'],['She buyed a new phone.','She bought a new phone.','Buy tidak beraturan: buy – bought – bought.']],
+ note:{h:'Aturan ejaan -ed & kata kerja tidak beraturan',it:['Umumnya + ed: work → worked. Berakhiran -e cukup + d: live → lived.','Konsonan + y → ied: study → studied (tapi vokal + y: play → played).','Satu suku kata pola konsonan-vokal-konsonan → gandakan konsonan akhir: stop → stopped, plan → planned.','Tidak beraturan, harus dihafal: go → went, eat → ate, write → wrote, take → took, buy → bought, think → thought.']},
+ ielts:'Writing Task 1 dengan tahun yang sudah lewat: "In 1990, coal [accounted] for 60% of energy production, but this figure [fell] to 30% by 2010." Speaking Part 2 ("Describe a time when…") hampir seluruhnya memakai Simple Past.',
+ rel:[['present-perfect','Waktu spesifik vs masih terhubung ke sekarang'],['past-continuous','Aksi pendek vs aksi yang sedang berlangsung'],['past-perfect','Urutan dua kejadian di masa lalu']],
+ tp:'yesterday'},
+
+{id:'present-simple',name:'Simple Present',alt:'Present Simple',time:'present',asp:'simple',nick:'Kebiasaan & fakta',
+ gist:'Untuk hal yang rutin, fakta yang selalu benar, keadaan, dan jadwal tetap. Yang ditunjuk bukan satu kejadian, tapi pola yang berulang.',
+ f:{pos:'S + V1(s/es)',neg:'S + do/does + not + V1',q:'Do/Does + S + V1?',short:'Yes, S + do/does. · No, S + don’t/doesn’t.'},
+ f2:{h:'Dengan to be (kalimat nominal)',pos:'S + am/is/are + adj/noun/ket.',neg:'S + am/is/are + not + adj/noun/ket.',q:'Am/Is/Are + S + adj/noun/ket.?'},
+ tl:[{t:'rep',a:6,b:94,n:12,s:'every day'}],
+ cap:'Tanda × berulang di sepanjang garis: terjadi lagi dan lagi (kebiasaan) atau selalu benar (fakta), di masa lalu, sekarang, dan nanti.',
+ ex0:'She [studies] English every day.',
+ uses:[
+  {h:'Kebiasaan & rutinitas',d:'Hal yang dilakukan berulang kali, sering ditemani kata seperti always, usually, every day.',ex:[['I [drink] coffee every morning.','Saya minum kopi setiap pagi.'],['She [takes] the MRT to work.','Dia naik MRT ke kantor.'],['We [don’t eat] out on weekdays.','Kami tidak makan di luar pada hari kerja.']]},
+  {h:'Fakta umum & kebenaran ilmiah',d:'Sesuatu yang selalu benar, tidak tergantung waktu.',ex:[['Water [boils] at 100°C.','Air mendidih pada 100°C.'],['The sun [rises] in the east.','Matahari terbit di timur.']]},
+  {h:'Jadwal tetap, walau di masa depan',d:'Jadwal resmi seperti transportasi, kelas, atau acara, meskipun terjadinya besok.',ex:[['The train [leaves] at 7:15 tomorrow.','Keretanya berangkat jam 7.15 besok.'],['The IELTS test [starts] at 9 a.m.','Tes IELTS dimulai jam 9 pagi.']]},
+  {h:'Keadaan, perasaan, pikiran (stative verbs)',d:'Kata kerja keadaan seperti know, like, want, need, believe, belong memakai bentuk simple, bukan continuous.',ex:[['I [know] the answer.','Saya tahu jawabannya.'],['This laptop [belongs] to my company.','Laptop ini milik perusahaan saya.']]},
+  {h:'Setelah when, if, as soon as (untuk masa depan)',d:'Di anak kalimat waktu atau syarat, masa depan ditulis dengan Simple Present, bukan will.',ex:[['I’ll call you when I [arrive].','Saya akan meneleponmu saat saya tiba.'],['If it [rains], we’ll stay home.','Kalau hujan, kami di rumah saja.']]}
+ ],
+ sig:['always','usually','often','sometimes','rarely','never','every day / week','on Mondays','once a week'],
+ err:[['She study English.','She studies English.','Subjek he / she / it (orang ketiga tunggal) → kata kerja + s/es.'],['Does she studies English?','Does she study English?','Setelah do / does, kata kerja kembali ke V1. Tanda orang ketiga sudah dibawa oleh does.'],['I am agree with you.','I agree with you.','Agree sudah kata kerja, jadi tidak perlu am/is/are. Ini kesalahan klasik penutur bahasa Indonesia.'],['He don’t like spicy food.','He doesn’t like spicy food.','He / she / it → does not (doesn’t).']],
+ note:{h:'Aturan ejaan -s / -es',it:['Umumnya + s: work → works, play → plays.','Berakhiran -s, -sh, -ch, -x, -o → + es: watch → watches, go → goes, fix → fixes.','Konsonan + y → ies: study → studies, carry → carries.','Tidak beraturan: have → has, be → is.']},
+ ielts:'Writing Task 2 untuk pernyataan umum dan argumen: "Many people [believe] that technology [makes] life easier." Speaking Part 1 tentang rutinitas: "I usually [go] to the gym after work." Diagram proses di Task 1 memakai versi pasifnya: "The leaves [are picked] and then [dried]."',
+ rel:[['present-continuous','Kebiasaan vs sedang terjadi'],['present-perfect','Fakta sekarang vs pengalaman sampai sekarang']],
+ tp:'every day'},
+
+{id:'future-simple',name:'Simple Future',alt:'Future Simple (will / be going to)',time:'future',asp:'simple',nick:'Rencana & prediksi',
+ gist:'Untuk hal yang akan terjadi. Ada dua bentuk utama: will (keputusan spontan, janji, prediksi berdasarkan pendapat) dan be going to (rencana yang sudah diputuskan, prediksi dari bukti).',
+ f:{pos:'S + will + V1',neg:'S + will + not + V1',q:'Will + S + V1?',short:'Yes, S + will. · No, S + won’t.'},
+ f2:{h:'Dengan be going to',pos:'S + am/is/are + going to + V1',neg:'S + am/is/are + not + going to + V1',q:'Am/Is/Are + S + going to + V1?'},
+ tl:[{t:'x',at:74,s:'tomorrow'}],
+ cap:'Satu tanda × di kanan garis Now: satu kejadian di satu titik di masa depan.',
+ ex0:'I [will study] English tomorrow.',
+ uses:[
+  {h:'Keputusan spontan (will)',d:'Diputuskan saat itu juga, ketika sedang berbicara.',ex:[['The phone’s ringing. I[’ll get] it.','Teleponnya bunyi. Biar saya yang angkat.'],['I’m tired. I think I[’ll go] to bed.','Saya capek. Sepertinya saya mau tidur.']]},
+  {h:'Janji, tawaran, permintaan (will)',d:'',ex:[['I[’ll help] you with your essay.','Saya akan bantu esaimu.'],['[Will] you [send] me the file?','Bisa kirimkan file-nya?']]},
+  {h:'Prediksi berdasarkan pendapat (will)',d:'Biasanya dengan I think, probably, I’m sure.',ex:[['I think AI [will change] the way we learn.','Saya rasa AI akan mengubah cara kita belajar.']]},
+  {h:'Rencana yang sudah diputuskan (going to)',d:'Niatnya sudah ada sebelum berbicara.',ex:[['I[’m going to take] the IELTS test in March.','Saya akan ikut tes IELTS bulan Maret (sudah direncanakan).']]},
+  {h:'Prediksi dari bukti yang terlihat (going to)',d:'Ada tanda-tanda sekarang yang menunjukkan hal itu akan terjadi.',ex:[['Look at those dark clouds. It[’s going to rain].','Lihat awan gelap itu. Sebentar lagi hujan.']]}
+ ],
+ sig:['tomorrow','next week / month / year','soon','tonight','in 2030','in two days','I think …','probably'],
+ err:[['I will to go there.','I will go there.','Setelah will langsung V1, tanpa to.'],['She wills come.','She will come.','Will tidak pernah mendapat -s.'],['I going to study tonight.','I’m going to study tonight.','Going to butuh am / is / are di depannya.'],['When I will arrive, I will call you.','When I arrive, I will call you.','Setelah when / if / as soon as / before / after, pakai Simple Present untuk masa depan.']],
+ note:{h:'Cara lain membicarakan masa depan',it:['Present Continuous untuk janji temu yang sudah diatur: "I’m meeting my manager at 3."','Simple Present untuk jadwal resmi: "The flight leaves at 6 a.m."','Shall untuk tawaran atau ajakan dengan I / we: "Shall we start?"']},
+ ielts:'Writing Task 1 (grafik proyeksi): variasikan dengan "is expected to / is projected to / will": "The population [is projected to reach] 10 million by 2040." Speaking Part 3: "I think people [will rely] more on AI in the future."',
+ rel:[['present-continuous','Rencana pasti yang sudah diatur'],['future-continuous','Satu titik vs sedang berlangsung di masa depan']],
+ tp:'tomorrow'},
+
+{id:'past-continuous',name:'Past Continuous',alt:'Past Progressive',time:'past',asp:'cont',nick:'Sedang terjadi di masa lalu',
+ gist:'Untuk aksi yang sedang berlangsung pada titik tertentu di masa lalu. Sering menjadi latar yang kemudian dipotong oleh aksi pendek (Simple Past).',
+ f:{pos:'S + was/were + V-ing',neg:'S + was/were + not + V-ing',q:'Was/Were + S + V-ing?',short:'Yes, S + was/were. · No, S + wasn’t/weren’t.'},
+ tl:[{t:'bar',a:10,b:38,s:'was cooking'},{t:'x',at:28,s:'power went out',row:1,ink:true}],
+ cap:'Garis tebal (aksi panjang) di masa lalu, dipotong oleh tanda × hitam (aksi pendek, Simple Past).',
+ ex0:'I [was studying] when the phone rang.',
+ uses:[
+  {h:'Sedang berlangsung pada waktu tertentu',d:'Titik waktunya di masa lalu, dan aksinya sedang berjalan saat itu.',ex:[['At 9 p.m. last night, I [was watching] a movie.','Jam 9 malam tadi, saya sedang nonton film.']]},
+  {h:'Aksi panjang yang dipotong aksi pendek',d:'Aksi panjang = Past Continuous, aksi pendek = Simple Past, biasanya dihubungkan dengan when.',ex:[['I [was cooking] dinner when the power went out.','Saya sedang masak makan malam ketika listrik padam.'],['She [was driving] to work when she got the call.','Dia sedang menyetir ke kantor saat telepon itu masuk.']]},
+  {h:'Dua aksi bersamaan (while)',d:'',ex:[['While I [was studying], my roommate [was playing] the guitar.','Saat saya belajar, teman sekamar saya main gitar.']]},
+  {h:'Latar suasana dalam cerita',d:'Memberi gambaran situasi sebelum kejadian utama.',ex:[['The sun [was shining] and people [were walking] along the river.','Matahari bersinar dan orang-orang berjalan di tepi sungai.']]}
+ ],
+ sig:['at 8 p.m. yesterday','at that time','at this time last year','when','while','all day yesterday'],
+ err:[['When I was arriving, she cooked.','When I arrived, she was cooking.','Aksi pendek (arrive) = Simple Past, aksi panjang (cook) = Past Continuous.'],['They was playing football.','They were playing football.','I / he / she / it → was. You / we / they → were.'],['I was knowing him at university.','I knew him at university.','Know adalah stative verb, tidak dipakai dalam bentuk -ing.']],
+ ielts:'Speaking Part 2 jadi lebih hidup dengan latar: "I [was walking] home from work when I saw a small café I’d never noticed before." Menggabungkan Past Continuous, Simple Past, dan Past Perfect dalam satu cerita menunjukkan grammatical range.',
+ rel:[['past-simple','Latar panjang vs aksi pendek'],['past-perfect-continuous','Sedang berlangsung vs sudah berapa lama']],
+ tp:'when the phone rang'},
+
+{id:'present-continuous',name:'Present Continuous',alt:'Present Progressive',time:'present',asp:'cont',nick:'Sedang terjadi',
+ gist:'Untuk aksi yang sedang berlangsung saat ini atau di sekitar periode sekarang (sementara), tren yang sedang berubah, dan rencana yang sudah diatur.',
+ f:{pos:'S + am/is/are + V-ing',neg:'S + am/is/are + not + V-ing',q:'Am/Is/Are + S + V-ing?',short:'Yes, S + am/is/are. · No, S + ’m not/isn’t/aren’t.'},
+ tl:[{t:'bar',a:36,b:58,d:70,s:'am writing'}],
+ cap:'Garis tebal melintasi Now: aksinya sudah mulai, sedang berjalan, dan belum selesai. Bagian putus-putus berarti masih akan berlanjut.',
+ ex0:'She [is studying] English right now.',
+ uses:[
+  {h:'Sedang terjadi saat berbicara',d:'',ex:[['I[’m writing] an email right now.','Saya sedang menulis email sekarang.'],['Listen! Someone [is knocking] on the door.','Dengar! Ada yang mengetuk pintu.']]},
+  {h:'Situasi sementara',d:'Tidak harus tepat detik ini, tapi berlangsung di sekitar periode sekarang.',ex:[['I[’m staying] with my cousin until I find an apartment.','Saya menumpang di rumah sepupu sampai dapat apartemen.'],['She[’s preparing] for IELTS this month.','Bulan ini dia sedang persiapan IELTS.']]},
+  {h:'Tren & perubahan yang sedang berjalan',d:'',ex:[['The cost of living [is rising].','Biaya hidup sedang naik.'],['More people [are working] remotely.','Makin banyak orang bekerja jarak jauh.']]},
+  {h:'Rencana pasti yang sudah diatur',d:'Biasanya ada waktu dan pihak lain yang terlibat.',ex:[['We[’re flying] to Bali on Friday.','Kami terbang ke Bali hari Jumat (tiketnya sudah ada).']]},
+  {h:'Kebiasaan yang menjengkelkan (always)',d:'',ex:[['He[’s always leaving] dirty dishes in the sink.','Dia selalu saja meninggalkan piring kotor di wastafel.']]}
+ ],
+ sig:['now','right now','at the moment','currently','today','this week / month','these days','Look!','Listen!'],
+ err:[['She studying now.','She is studying now.','Wajib ada am / is / are sebelum V-ing.'],['I am want a coffee.','I want a coffee.','Want adalah stative verb → pakai Simple Present.'],['I am knowing the answer.','I know the answer.','Stative verb (know, like, need, believe, understand) biasanya tidak dipakai dalam bentuk -ing.'],['He is writeing a report.','He is writing a report.','Kata kerja berakhiran -e: buang e lalu + ing.']],
+ note:{h:'Aturan ejaan -ing & stative verbs',it:['Umumnya + ing: work → working, study → studying.','Berakhiran -e: buang e → write → writing, make → making.','Satu suku kata pola konsonan-vokal-konsonan: gandakan konsonan → run → running, swim → swimming.','-ie → -ying: lie → lying, die → dying.','Stative verbs (know, like, love, hate, want, need, believe, understand, belong, seem) biasanya tidak dipakai dalam bentuk -ing.']},
+ ielts:'Speaking Part 1 sering dibuka dengan "Do you work or are you a student?" → "I[’m currently working] as a software engineer." Writing Task 2 untuk tren: "More and more people [are choosing] to study online."',
+ rel:[['present-simple','Sementara vs permanen'],['present-perfect-continuous','Sedang terjadi vs sudah berapa lama']],
+ tp:'right now'},
+
+{id:'future-continuous',name:'Future Continuous',alt:'Future Progressive',time:'future',asp:'cont',nick:'Sedang terjadi di masa depan',
+ gist:'Untuk aksi yang akan sedang berlangsung pada titik tertentu di masa depan. Juga dipakai untuk menanyakan rencana orang dengan lebih sopan.',
+ f:{pos:'S + will + be + V-ing',neg:'S + will + not + be + V-ing',q:'Will + S + be + V-ing?',short:'Yes, S + will. · No, S + won’t.'},
+ f2:{h:'Dengan be going to',pos:'S + am/is/are + going to + be + V-ing',neg:'S + am/is/are + not + going to + be + V-ing',q:'Am/Is/Are + S + going to + be + V-ing?'},
+ tl:[{t:'bar',a:60,b:88,s:'will be taking'},{t:'ref',at:74,s:'10 a.m. tomorrow'}],
+ cap:'Garis tebal di masa depan yang melewati titik acuan (garis vertikal putus-putus): pada titik itu aksinya sedang berjalan.',
+ ex0:'I [will be studying] at 8 p.m. tomorrow.',
+ uses:[
+  {h:'Sedang berlangsung pada titik di masa depan',d:'',ex:[['At 10 a.m. tomorrow, I[’ll be taking] the speaking test.','Jam 10 pagi besok, saya sedang tes speaking.'],['This time next year, she[’ll be studying] in Germany.','Tahun depan pada waktu ini, dia sedang kuliah di Jerman.']]},
+  {h:'Aksi yang memang akan terjadi',d:'Tidak menekankan niat, hanya bahwa hal itu pasti terjadi sebagai bagian dari rutinitas atau rencana.',ex:[['I[’ll be passing] the supermarket anyway, so I can buy milk.','Saya toh akan lewat supermarket, jadi sekalian beli susu.']]},
+  {h:'Menanyakan rencana secara sopan',d:'Lebih halus daripada "Will you use…?"',ex:[['[Will] you [be using] the meeting room this afternoon?','Apakah ruang rapat akan dipakai sore ini?']]},
+  {h:'Sedang berlangsung saat aksi lain terjadi',d:'',ex:[['When you arrive, I[’ll be waiting] at the station.','Saat kamu tiba, saya sudah menunggu di stasiun.']]}
+ ],
+ sig:['at this time tomorrow','at 8 p.m. tonight','this time next week / year','when you arrive','all day tomorrow'],
+ err:[['I will being working.','I will be working.','Setelah will selalu bentuk dasar: be, bukan being.'],['When you will arrive, I will be waiting.','When you arrive, I will be waiting.','Anak kalimat waktu (when) pakai Simple Present.'],['This time tomorrow I will be knowing the result.','By this time tomorrow I will know the result.','Know adalah stative verb, tidak dipakai dalam bentuk -ing.']],
+ ielts:'Speaking Part 1 dan 3 tentang rencana: "This time next year, I[’ll be studying] for my master’s abroad." Bentuk ini jarang dipakai kandidat, jadi memakainya dengan tepat menambah nilai grammatical range.',
+ rel:[['future-simple','Satu titik vs sedang berlangsung'],['future-perfect','Sedang berjalan vs sudah selesai pada titik itu']],
+ tp:'at this time tomorrow'},
+
+{id:'past-perfect',name:'Past Perfect',alt:'',time:'past',asp:'perf',nick:'Masa lalunya masa lalu',
+ gist:'Untuk kejadian yang sudah selesai SEBELUM kejadian atau titik lain di masa lalu. Membantu pembaca tahu mana yang terjadi lebih dulu.',
+ f:{pos:'S + had + V3',neg:'S + had + not + V3',q:'Had + S + V3?',short:'Yes, S + had. · No, S + hadn’t.'},
+ tl:[{t:'x',at:12,s:'train had left'},{t:'arr',a:12,b:34},{t:'ref',at:34,s:'I arrived'}],
+ cap:'Dua kejadian di masa lalu: tanda × (Past Perfect) terjadi lebih dulu, lalu titik acuan (Simple Past) terjadi sesudahnya.',
+ ex0:'I [had studied] English before I moved here.',
+ uses:[
+  {h:'Selesai sebelum kejadian lain di masa lalu',d:'',ex:[['When I got to the station, the train [had] already [left].','Saat saya tiba di stasiun, keretanya sudah berangkat.'],['She [had never seen] snow before she moved to Tokyo.','Dia belum pernah melihat salju sebelum pindah ke Tokyo.']]},
+  {h:'Menjelaskan penyebab di masa lalu',d:'',ex:[['I was hungry because I [hadn’t eaten] all day.','Saya lapar karena belum makan seharian.']]},
+  {h:'Conditional tipe 3 & penyesalan',d:'Berandai-andai tentang masa lalu yang tidak terjadi.',ex:[['If I [had studied] harder, I would have passed.','Seandainya saya belajar lebih giat, saya pasti lulus.'],['I wish I [had booked] the tickets earlier.','Andai saja saya pesan tiketnya lebih awal.']]},
+  {h:'Reported speech (kalimat tidak langsung)',d:'Simple Past atau Present Perfect "mundur" menjadi Past Perfect.',ex:[['“I lost my phone.” → She said she [had lost] her phone.','Dia bilang ponselnya hilang.']]}
+ ],
+ sig:['before','after','by the time','already','when','until','never … before','by then'],
+ err:[['By the time she came, we already ate.','By the time she came, we had already eaten.','Makan terjadi sebelum dia datang → Past Perfect.'],['If I would have known, I would have come.','If I had known, I would have come.','Di anak kalimat if (tipe 3) pakai Past Perfect, bukan would have.'],['I had went there before.','I had gone there before.','Setelah had pakai V3 (gone), bukan V2 (went).']],
+ note:{h:'Kapan Past Perfect tidak perlu',it:['Jika urutan sudah jelas dari kata sambung (after, then, and), Simple Past cukup: "After I finished work, I went to the gym."','Jangan memakai Past Perfect hanya karena kejadiannya "sudah lama". Ia selalu butuh titik acuan lain di masa lalu.']},
+ ielts:'Writing Task 1 dengan dua titik waktu lampau: "By 2010, the number of users [had doubled]." Speaking Part 2 untuk latar belakang cerita: "I[’d never been] abroad before that trip."',
+ rel:[['past-simple','Urutan kejadian di masa lalu'],['past-perfect-continuous','Hasil vs durasi sebelum titik acuan']],
+ tp:'before the class started'},
+
+{id:'present-perfect',name:'Present Perfect',alt:'',time:'present',asp:'perf',nick:'Masa lalu yang terhubung ke sekarang',
+ gist:'Untuk kejadian di masa lalu yang waktunya tidak penting atau tidak disebut, tapi masih relevan sekarang: pengalaman, hasil yang terasa sekarang, atau keadaan yang dimulai di masa lalu dan masih berlangsung.',
+ f:{pos:'S + have/has + V3',neg:'S + have/has + not + V3',q:'Have/Has + S + V3?',short:'Yes, S + have/has. · No, S + haven’t/hasn’t.'},
+ f2:{h:'Dengan to be (kalimat nominal)',pos:'S + have/has + been + adj/noun/ket.',neg:'S + have/has + not + been + adj/noun/ket.',q:'Have/Has + S + been + adj/noun/ket.?'},
+ tl:[{t:'rg',a:8,b:44,s:'kapan saja sebelum sekarang'},{t:'x',at:24,s:'have visited'},{t:'arr',a:24,b:50}],
+ cap:'Tanda × bisa di mana saja di dalam kotak, karena waktunya tidak penting. Panahnya menunjuk Now: yang penting adalah hubungannya dengan sekarang.',
+ ex0:'I [have studied] English since 2020.',
+ uses:[
+  {h:'Pengalaman hidup (waktu tidak disebut)',d:'Sering dengan ever, never, before, … times.',ex:[['I[’ve visited] Japan twice.','Saya sudah dua kali ke Jepang.'],['[Have] you ever [tried] durian?','Pernah coba durian?']]},
+  {h:'Hasilnya terasa sekarang',d:'',ex:[['I[’ve lost] my keys. I can’t get in.','Kunci saya hilang. Saya tidak bisa masuk.'],['She[’s cut] her hair. It looks great.','Dia potong rambut. Kelihatan bagus.']]},
+  {h:'Mulai di masa lalu & masih berlangsung (since / for)',d:'Untuk keadaan (stative) atau aksi yang masih berlanjut.',ex:[['I[’ve lived] in Singapore since January.','Saya tinggal di Singapura sejak Januari (sampai sekarang).'],['We[’ve known] each other for ten years.','Kami sudah saling kenal sepuluh tahun.']]},
+  {h:'Baru saja terjadi (just / already / yet)',d:'',ex:[['I[’ve just finished] my essay.','Saya baru saja selesai menulis esai.'],['[Has] the meeting [started] yet?','Rapatnya sudah mulai?']]},
+  {h:'Periode yang belum selesai',d:'Today, this week, this year, selama periodenya masih berjalan.',ex:[['I[’ve drunk] three cups of coffee today.','Hari ini saya sudah minum tiga cangkir kopi.']]}
+ ],
+ sig:['ever','never','already','yet','just','since','for','so far','recently','lately','up to now','today / this week'],
+ err:[['I have seen him yesterday.','I saw him yesterday.','Waktu spesifik di masa lalu (yesterday) → Simple Past.'],['She have finished the report.','She has finished the report.','He / she / it → has.'],['I live here since 2020.','I have lived here since 2020.','Sejak 2020 sampai sekarang → Present Perfect. Bahasa Indonesia tidak membedakan ini, jadi sangat sering salah.'],['I have worked here since three years.','I have worked here for three years.','since + titik waktu (since 2023), for + durasi (for three years).']],
+ note:{h:'Gone vs been, already vs yet',it:['He has gone to Japan → dia pergi ke Jepang dan masih di sana.','He has been to Japan → dia pernah ke Jepang dan sudah kembali.','Already biasanya di tengah kalimat positif: I’ve already eaten.','Yet di akhir kalimat negatif dan tanya: I haven’t eaten yet. / Have you eaten yet?']},
+ ielts:'Pembuka Writing Task 2 yang sangat umum: "In recent years, online learning [has become] increasingly popular." Speaking: "I[’ve been] interested in photography since I was a teenager."',
+ rel:[['past-simple','Terhubung ke sekarang vs waktu spesifik'],['present-perfect-continuous','Hasil vs durasi']],
+ tp:''},
+
+{id:'future-perfect',name:'Future Perfect',alt:'',time:'future',asp:'perf',nick:'Sudah selesai sebelum titik di masa depan',
+ gist:'Untuk aksi yang akan sudah selesai sebelum titik waktu tertentu di masa depan. Kata kuncinya hampir selalu "by …".',
+ f:{pos:'S + will + have + V3',neg:'S + will + not + have + V3',q:'Will + S + have + V3?',short:'Yes, S + will. · No, S + won’t.'},
+ f2:{h:'Dengan be going to (jarang dipakai)',pos:'S + am/is/are + going to + have + V3',neg:'S + am/is/are + not + going to + have + V3',q:'Am/Is/Are + S + going to + have + V3?'},
+ tl:[{t:'rg',a:53,b:78,s:'kapan saja sebelumnya'},{t:'x',at:64,s:'will have finished'},{t:'ref',at:82,s:'by Friday'}],
+ cap:'Tanda × bisa kapan saja di dalam kotak. Yang penting: sudah terjadi sebelum titik acuan di masa depan (by Friday).',
+ ex0:'I [will have finished] the course by June.',
+ uses:[
+  {h:'Selesai sebelum titik di masa depan',d:'',ex:[['By December, I[’ll have finished] the project.','Sebelum Desember, saya sudah menyelesaikan proyeknya.'],['The film [will have started] by the time we get there.','Filmnya pasti sudah mulai saat kita sampai.']]},
+  {h:'Durasi sampai titik di masa depan (stative)',d:'Untuk kata kerja keadaan seperti live, know, be.',ex:[['By next May, I[’ll have lived] here for two years.','Mei depan, saya sudah tinggal di sini dua tahun.']]},
+  {h:'Menebak sesuatu yang mungkin sudah terjadi',d:'',ex:[['You[’ll have heard] the news by now.','Kamu pasti sudah dengar beritanya.']]}
+ ],
+ sig:['by Friday / by 2030','by the time + Simple Present','before','by then','in two years’ time'],
+ err:[['By the time you will come, I will have left.','By the time you come, I will have left.','Setelah by the time / when → Simple Present.'],['I will have finish the report by 5.','I will have finished the report by 5.','Setelah have pakai V3.'],['She will has arrived by noon.','She will have arrived by noon.','Setelah will selalu have (bentuk dasar), bukan has.']],
+ ielts:'Writing Task 1 untuk proyeksi: "By 2050, the global population [will have reached] nearly 10 billion." Struktur ini jarang dipakai kandidat, jadi menambah variasi grammar.',
+ rel:[['future-continuous','Sudah selesai vs sedang berjalan pada titik itu'],['future-perfect-continuous','Hasil vs durasi sampai titik itu']],
+ tp:'by the time the class starts'},
+
+{id:'past-perfect-continuous',name:'Past Perfect Continuous',alt:'Past Perfect Progressive',time:'past',asp:'pc',nick:'Durasi sampai titik di masa lalu',
+ gist:'Untuk aksi yang sudah berlangsung selama beberapa waktu sampai titik atau kejadian lain di masa lalu. Fokusnya pada durasi sebelum titik itu.',
+ f:{pos:'S + had + been + V-ing',neg:'S + had + not + been + V-ing',q:'Had + S + been + V-ing?',short:'Yes, S + had. · No, S + hadn’t.'},
+ tl:[{t:'bar',a:6,b:34,s:'had been waiting',sub:'for 40 minutes'},{t:'ref',at:34,s:'bus came'}],
+ cap:'Garis tebal berjalan di masa lalu dan berhenti tepat di titik acuan (kejadian lain di masa lalu). Panjang garisnya = durasinya.',
+ ex0:'I [had been studying] for an hour when you called.',
+ uses:[
+  {h:'Durasi sebelum kejadian lain di masa lalu',d:'',ex:[['I [had been waiting] for 40 minutes when the bus finally came.','Saya sudah menunggu 40 menit ketika busnya akhirnya datang.'],['She [had been working] there for ten years before she resigned.','Dia sudah bekerja di sana sepuluh tahun sebelum mengundurkan diri.']]},
+  {h:'Penyebab keadaan di masa lalu (ada buktinya)',d:'',ex:[['The ground was wet because it [had been raining].','Tanahnya basah karena tadi hujan.'],['He was tired because he [had been driving] all night.','Dia capek karena menyetir semalaman.']]},
+  {h:'Reported speech dari Present Perfect Continuous',d:'',ex:[['“I’ve been working all day.” → She said she [had been working] all day.','Dia bilang dia bekerja seharian.']]}
+ ],
+ sig:['for','since','before','when','until','by the time','all day / night'],
+ err:[['I had been knowing him for years.','I had known him for years.','Stative verb → Past Perfect biasa.'],['They had been wait for an hour.','They had been waiting for an hour.','Setelah been pakai V-ing.'],['I was waiting for two hours when the bus came.','I had been waiting for two hours when the bus came.','Ada durasi sampai titik di masa lalu → Past Perfect Continuous lebih tepat.']],
+ ielts:'Speaking Part 2: "I[’d been planning] the trip for months, so I was really excited when the day finally came." Bentuk singkat I’d been… terdengar natural saat berbicara.',
+ rel:[['past-perfect','Durasi vs hasil sebelum titik acuan'],['past-continuous','Sudah berapa lama vs sedang berlangsung']],
+ tp:'for an hour before the class started'},
+
+{id:'present-perfect-continuous',name:'Present Perfect Continuous',alt:'Present Perfect Progressive',time:'present',asp:'pc',nick:'Durasi sampai sekarang',
+ gist:'Untuk aksi yang dimulai di masa lalu dan masih berlangsung sampai sekarang (atau baru saja berhenti), dengan fokus pada durasi atau prosesnya.',
+ f:{pos:'S + have/has + been + V-ing',neg:'S + have/has + not + been + V-ing',q:'Have/Has + S + been + V-ing?',short:'Yes, S + have/has. · No, S + haven’t/hasn’t.'},
+ tl:[{t:'bar',a:16,b:50,d:62,s:'have been studying',sub:'for 3 years'}],
+ cap:'Garis tebal dimulai di masa lalu dan sampai ke Now, dan bisa terus berlanjut (putus-putus). Fokusnya pada panjang garis: sudah berapa lama.',
+ ex0:'She [has been studying] English for three years.',
+ uses:[
+  {h:'Mulai di masa lalu & masih berlangsung',d:'Fokus pada durasi: for, since, how long.',ex:[['I[’ve been studying] English for three years.','Saya sudah belajar bahasa Inggris selama tiga tahun (dan masih).'],['How long [have] you [been working] here?','Sudah berapa lama kamu bekerja di sini?']]},
+  {h:'Baru saja berhenti, buktinya terlihat',d:'',ex:[['I’m sweaty because I[’ve been running].','Saya berkeringat karena habis lari.'],['Your eyes are red. [Have] you [been crying]?','Matamu merah. Habis menangis?']]},
+  {h:'Aksi berulang akhir-akhir ini',d:'',ex:[['I[’ve been waking up] early lately.','Akhir-akhir ini saya bangun pagi.']]}
+ ],
+ sig:['for','since','all day','all morning','how long','lately','recently'],
+ err:[['I am studying English for three years.','I have been studying English for three years.','Durasi dari masa lalu sampai sekarang (for three years) → Perfect Continuous, bukan Present Continuous.'],['I have been knowing her for years.','I have known her for years.','Stative verb → Present Perfect.'],['How long are you working here?','How long have you been working here?','Pertanyaan "sudah berapa lama" → Present Perfect (Continuous).']],
+ note:{h:'Present Perfect vs Present Perfect Continuous',it:['Hasil atau jumlah → Present Perfect: "I’ve written three essays today."','Proses atau durasi → Perfect Continuous: "I’ve been writing essays all day."','"I’ve read the book" = sudah selesai. "I’ve been reading the book" = sedang dibaca, mungkin belum selesai.']},
+ ielts:'Speaking Part 1: "How long have you been living there?" → "I[’ve been living] in this city for about a year." Menjawab dengan tense yang sama dengan pertanyaan menunjukkan kontrol grammar yang baik.',
+ rel:[['present-perfect','Durasi vs hasil'],['present-continuous','Sudah berapa lama vs sedang terjadi']],
+ tp:'for an hour'},
+
+{id:'future-perfect-continuous',name:'Future Perfect Continuous',alt:'Future Perfect Progressive',time:'future',asp:'pc',nick:'Durasi sampai titik di masa depan',
+ gist:'Untuk menyatakan sudah berapa lama sebuah aksi akan berlangsung ketika sampai di titik tertentu di masa depan. Aksinya bisa sudah dimulai sekarang atau sebelumnya.',
+ f:{pos:'S + will + have + been + V-ing',neg:'S + will + not + have + been + V-ing',q:'Will + S + have + been + V-ing?',short:'Yes, S + will. · No, S + won’t.'},
+ f2:{h:'Dengan be going to (jarang dipakai)',pos:'S + am/is/are + going to + have + been + V-ing',neg:'S + am/is/are + not + going to + have + been + V-ing',q:'Am/Is/Are + S + going to + have + been + V-ing?'},
+ tl:[{t:'bar',a:24,b:80,s:'will have been studying',sub:'for 2 years'},{t:'ref',at:80,s:'next Monday'}],
+ cap:'Garis tebal bisa dimulai di masa lalu, melewati Now, dan berlangsung sampai titik acuan di masa depan. Fokusnya pada durasi sampai titik itu.',
+ ex0:'By June, I [will have been studying] English for two years.',
+ uses:[
+  {h:'Durasi sampai titik di masa depan',d:'',ex:[['By next Monday, I[’ll have been studying] English for two years.','Senin depan, genap dua tahun saya belajar bahasa Inggris.'],['In June, she [will have been working] here for five years.','Bulan Juni nanti, dia sudah bekerja di sini lima tahun.']]},
+  {h:'Penyebab keadaan di masa depan',d:'',ex:[['He’ll be exhausted when he arrives because he [will have been driving] for ten hours.','Dia pasti kelelahan saat tiba karena sudah menyetir sepuluh jam.']]}
+ ],
+ sig:['by next Monday','by the time + Simple Present','for + durasi','by then','in June'],
+ err:[['By 2027, I will have been work here for three years.','By 2027, I will have been working here for three years.','Setelah been pakai V-ing.'],['By next year I will have been knowing her for ten years.','By next year I will have known her for ten years.','Stative verb → Future Perfect.'],['By the time she will arrive, we will have been waiting for an hour.','By the time she arrives, we will have been waiting for an hour.','Setelah by the time → Simple Present.']],
+ ielts:'Jarang dibutuhkan di Writing, tapi di Speaking bisa jadi variasi yang mengesankan: "By the end of this year, I[’ll have been working] in this industry for almost a decade."',
+ rel:[['future-perfect','Durasi vs hasil sampai titik itu'],['present-perfect-continuous','Durasi sampai sekarang vs sampai masa depan']],
+ tp:'for an hour by the time the class starts'}
+];
+const byId=Object.fromEntries(T.map(t=>[t.id,t]));
+
+const CMP=[
+ {h:'Simple Present vs Present Continuous',r:'Kebiasaan, fakta, keadaan permanen ↔ sedang terjadi sekarang atau hanya sementara.',s:[
+  {id:'present-simple',tl:[{t:'rep',a:6,b:94,n:12,s:'every day'}],en:'I [work] at a bank.',d:'Pekerjaan tetap, rutinitas sehari-hari.'},
+  {id:'present-continuous',tl:[{t:'bar',a:40,b:60,s:'this week'}],en:'I[’m working] from home this week.',d:'Hanya minggu ini, sementara.'}]},
+ {h:'Simple Past vs Present Perfect',r:'Waktu spesifik yang sudah selesai ↔ masa lalu yang masih terhubung ke sekarang (waktunya tidak disebut).',s:[
+  {id:'past-simple',tl:[{t:'x',at:28,s:'yesterday'}],en:'I [lost] my keys yesterday.',d:'Fokus pada kapan. Mungkin sekarang sudah ketemu.'},
+  {id:'present-perfect',tl:[{t:'rg',a:8,b:44,s:'kapan? tidak penting'},{t:'x',at:26,s:'have lost'},{t:'arr',a:26,b:50}],en:'I[’ve lost] my keys.',d:'Fokus pada akibatnya sekarang: kuncinya masih hilang.'}]},
+ {h:'Present Perfect vs Present Perfect Continuous',r:'Hasil atau jumlah yang sudah selesai ↔ proses atau durasi.',s:[
+  {id:'present-perfect',tl:[{t:'rep',a:14,b:42,n:3,s:'three essays'}],en:'I[’ve written] three essays today.',d:'Berapa banyak (hasil).'},
+  {id:'present-perfect-continuous',tl:[{t:'bar',a:16,b:50,s:'all morning'}],en:'I[’ve been writing] essays all morning.',d:'Berapa lama (proses).'}]},
+ {h:'Simple Past vs Past Continuous',r:'Aksi pendek yang selesai ↔ latar atau aksi panjang yang sedang berlangsung.',s:[
+  {id:'past-simple',tl:[{t:'x',at:30,s:'rang'}],en:'The phone [rang].',d:'Aksi pendek di satu titik.'},
+  {id:'past-continuous',tl:[{t:'bar',a:10,b:40,s:'was cooking'},{t:'x',at:30,s:'rang',row:1,ink:true}],en:'I [was cooking] when the phone rang.',d:'Aksi panjang yang terpotong aksi pendek.'}]},
+ {h:'Simple Past vs Past Perfect',r:'Satu kata kerja bisa mengubah urutan kejadian.',s:[
+  {id:'past-simple',tl:[{t:'ref',at:28,s:'I arrived'},{t:'x',at:33,s:'train left'}],en:'When I arrived, the train [left].',d:'Kereta berangkat saat atau tepat setelah saya tiba. Saya sempat melihatnya pergi.'},
+  {id:'past-perfect',tl:[{t:'x',at:10,s:'train had left'},{t:'arr',a:10,b:30},{t:'ref',at:30,s:'I arrived'}],en:'When I arrived, the train [had left].',d:'Kereta sudah pergi sebelum saya tiba.'}]},
+ {h:'Will vs Be going to',r:'Keputusan saat berbicara ↔ rencana yang sudah diputuskan sebelumnya.',s:[
+  {id:'future-simple',n:'will',tl:[{t:'dot',at:50,s:'putuskan sekarang'},{t:'arr',a:50,b:64},{t:'x',at:66,s:'get it'}],en:'The phone’s ringing. I[’ll get] it.',d:'Diputuskan saat itu juga.'},
+  {id:'future-simple',n:'be going to',tl:[{t:'dot',at:20,s:'sudah diputuskan'},{t:'arr',a:20,b:74},{t:'x',at:76,s:'take the test'}],en:'I[’m going to take] the IELTS test in March.',d:'Sudah direncanakan sebelum berbicara.'}]},
+ {h:'Future Continuous vs Future Perfect',r:'Sedang berlangsung pada titik di masa depan ↔ sudah selesai sebelum titik itu.',s:[
+  {id:'future-continuous',tl:[{t:'bar',a:60,b:86,s:'will be writing'},{t:'ref',at:72,s:'5 p.m.'}],en:'At 5 p.m., I[’ll be writing] my essay.',d:'Jam 5 saya masih menulis.'},
+  {id:'future-perfect',tl:[{t:'rg',a:52,b:70,s:'sebelum jam 5'},{t:'x',at:61,s:'will have written'},{t:'ref',at:74,s:'5 p.m.'}],en:'By 5 p.m., I[’ll have written] my essay.',d:'Jam 5 esainya sudah selesai.'}]}
+];
+
+const QZ=[
+ {q:'Water ___ at 100 degrees Celsius.',o:['boils','is boiling','boiled'],a:0,t:'present-simple',e:'Fakta ilmiah yang selalu benar → Simple Present. Subjek water = orang ketiga tunggal, jadi + s.'},
+ {q:'Look! It ___ outside, so bring an umbrella.',o:['rains','is raining','has rained'],a:1,t:'present-continuous',e:'"Look!" menandakan sedang terjadi saat ini → Present Continuous.'},
+ {q:'I ___ to Singapore in January 2026.',o:['have moved','moved','had moved'],a:1,t:'past-simple',e:'Ada waktu spesifik yang sudah lewat (in January 2026) → Simple Past. Present Perfect tidak dipakai dengan waktu spesifik.'},
+ {q:'I ___ in Singapore since January.',o:['live','am living','have lived'],a:2,t:'present-perfect',e:'Since + titik waktu, untuk keadaan yang dimulai di masa lalu dan masih berlangsung → Present Perfect.'},
+ {q:'___ she drink coffee every morning?',o:['Does','Do','Is'],a:0,t:'present-simple',e:'Kalimat tanya Simple Present dengan subjek she → Does + S + V1 (drink, bukan drinks).'},
+ {q:'I ___ dinner when the power went out.',o:['cooked','was cooking','have cooked'],a:1,t:'past-continuous',e:'Aksi panjang yang sedang berlangsung lalu dipotong aksi pendek (went out) → Past Continuous.'},
+ {q:'While I ___, my roommate was playing the guitar.',o:['studied','was studying','had studied'],a:1,t:'past-continuous',e:'While + dua aksi yang berlangsung bersamaan → keduanya Past Continuous.'},
+ {q:'When I got to the station, the train ___, so I took a taxi.',o:['already left','has already left','had already left'],a:2,t:'past-perfect',e:'Kereta berangkat sebelum saya tiba, dan keduanya di masa lalu → Past Perfect untuk kejadian yang lebih dulu.'},
+ {q:'If I ___ harder, I would have passed the test.',o:['studied','had studied','have studied'],a:1,t:'past-perfect',e:'Conditional tipe 3 (berandai tentang masa lalu): If + Past Perfect, would have + V3.'},
+ {q:'The phone is ringing. Don’t worry, I ___ it.',o:['will get','am going to get','get'],a:0,t:'future-simple',e:'Keputusan spontan yang dibuat saat berbicara → will.'},
+ {q:'We’ve booked the hotel. We ___ Bali next month.',o:['will visit','are going to visit','visit'],a:1,t:'future-simple',e:'Rencana yang sudah diputuskan sebelumnya (hotel sudah dipesan) → be going to. Present Continuous ("are visiting") juga benar.'},
+ {q:'At this time tomorrow, I ___ on a plane to Tokyo.',o:['will sit','will be sitting','will have sat'],a:1,t:'future-continuous',e:'Sedang berlangsung pada titik tertentu di masa depan (at this time tomorrow) → Future Continuous.'},
+ {q:'By the end of 2027, she ___ her master’s degree.',o:['will finish','will be finishing','will have finished'],a:2,t:'future-perfect',e:'By + waktu di masa depan, dan aksinya selesai sebelum titik itu → Future Perfect.'},
+ {q:'Online learning ___ increasingly popular in recent years.',o:['became','has become','becomes'],a:1,t:'present-perfect',e:'In recent years = periode dari masa lalu sampai sekarang → Present Perfect. Pola ini sering dipakai di pembuka IELTS Writing Task 2.'},
+ {q:'She ___ English for three years, and she still takes a class every week.',o:['studied','has been studying','had studied'],a:1,t:'present-perfect-continuous',e:'Dimulai tiga tahun lalu dan masih berlangsung, fokus pada durasi → Present Perfect Continuous.'},
+ {q:'I ___ for 40 minutes when the bus finally arrived.',o:['waited','have been waiting','had been waiting'],a:2,t:'past-perfect-continuous',e:'Durasi aksi yang berlangsung sampai titik lain di masa lalu (bus arrived) → Past Perfect Continuous.'},
+ {q:'By next June, he ___ at the company for five years.',o:['will have been working','will be working','is working'],a:0,t:'future-perfect-continuous',e:'Durasi (for five years) sampai titik di masa depan (by next June) → Future Perfect Continuous.'},
+ {q:'___ you ever ___ durian?',o:['Did … try','Have … tried','Had … tried'],a:1,t:'present-perfect',e:'Pengalaman hidup sampai sekarang + ever → Present Perfect. Dalam bahasa Inggris Amerika "Did you ever try" kadang terdengar, tapi untuk IELTS pakai Present Perfect.'}
+];
+
+const SUBJ={I:{be:'am',bp:'was',hv:'have',t3:0},You:{be:'are',bp:'were',hv:'have',t3:0},He:{be:'is',bp:'was',hv:'has',t3:1},She:{be:'is',bp:'was',hv:'has',t3:1},We:{be:'are',bp:'were',hv:'have',t3:0},They:{be:'are',bp:'were',hv:'have',t3:0}};
+const VB=[['study','studies','studied','studied','studying','English'],['cook','cooks','cooked','cooked','cooking','dinner'],['watch','watches','watched','watched','watching','a movie'],['play','plays','played','played','playing','the guitar'],['write','writes','wrote','written','writing','an essay'],['read','reads','read','read','reading','a novel'],['run','runs','ran','run','running','in the park'],['drink','drinks','drank','drunk','drinking','coffee']];
+const NEG={do:'don’t',does:'doesn’t',did:'didn’t',is:'isn’t',are:'aren’t',was:'wasn’t',were:'weren’t',will:'won’t',have:'haven’t',has:'hasn’t',had:'hadn’t'};
+const POS={am:'’m',is:'’s',are:'’re',will:'’ll',have:'’ve',has:'’s',had:'’d'};
+
+const $=id=>document.getElementById(id);
+const grid=$('grid'),det=$('det'),pick=$('pick'),cmp=$('cmp'),quiz=$('quiz'),score=$('score');
+const fm=s=>s.split(' + ').map(x=>{const q=x.endsWith('?'),w=q?x.slice(0,-1):x,c=w==='S'?'s':/^V/.test(w)?'v':w==='not'?'n':/adj|noun|ket/.test(w)?'o':'a';return `<span class="tk ${c}">${w}</span>${q?'?':''}`}).join('<i>+</i>');
+const hl=s=>s.replace(/\[([^\]]+)\]/g,'<b>$1</b>');
+const strip=s=>s.replace(/[\[\]]/g,'');
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+
+let st={s:'She',v:0,c:false,g:false},ans={},cur='present-simple';
+
+/* ---------- timeline ---------- */
+const reg=new Map();
+const ro=new ResizeObserver(es=>{for(const e of es)draw(e.target)});
+function mount(svg,spec,mini,anim){reg.set(svg,{spec,mini,anim,w:0});ro.observe(svg)}
+function sweep(){for(const k of [...reg.keys()])if(!k.isConnected){ro.unobserve(k);reg.delete(k)}}
+function draw(svg,force){
+  const o=reg.get(svg);if(!o)return;
+  const w=Math.round(svg.clientWidth);if(!w)return;
+  if(o.w===w&&!force)return;o.w=w;
+  const m=o.mini,A=m?48:118,e=A-(m?18:28),pad=m?10:16,H=m?68:168;
+  const X=p=>+(pad+(w-2*pad)*p/100).toFixed(1);
+  const r0=A-80,r1=A-58,b1=A+22,b2=A+42;
+  let g=`<line class="ax" x1="${pad}" y1="${A}" x2="${w-pad}" y2="${A}"/><path class="axh" d="M${w-pad+2} ${A}l-9 -5v10z"/><line class="now" x1="${X(50)}" y1="${A-(m?32:46)}" x2="${X(50)}" y2="${A+6}"/>`;
+  const L=[];
+  const lab=(x,y,s,c)=>{if(!m&&s)L.push(`<text class="${c}" x="${x}" y="${y}" text-anchor="middle">${s}</text>`)};
+  const ord={rg:0,ref:1,bar:2,arr:3,rep:4,x:5,dot:6};
+  [...o.spec].sort((a,b)=>ord[a.t]-ord[b.t]).forEach(el=>{
+    if(el.t==='rg'){const x1=X(el.a),x2=X(el.b),hh=m?24:36;g+=`<rect class="rg fade" x="${x1}" y="${e-hh/2}" width="${(x2-x1).toFixed(1)}" height="${hh}" rx="${hh/2}"/>`;lab((x1+x2)/2,r1,el.s,'')}
+    else if(el.t==='ref'){const x=X(el.at);g+=`<line class="ref" x1="${x}" y1="${e-(m?14:24)}" x2="${x}" y2="${A}"/><path class="rfm" d="M${x} ${A-6}l6 6-6 6-6-6z"/>`;lab(x,b2,el.s,'')}
+    else if(el.t==='bar'){const x1=X(el.a),x2=X(el.b),sw=m?8:13;if(el.d)g+=`<line class="bard fade" style="--d:.8s" x1="${x2}" y1="${e}" x2="${X(el.d)}" y2="${e}" stroke-width="${(sw*.45).toFixed(1)}"/>`;g+=`<line class="bar" pathLength="1" x1="${x1}" y1="${e}" x2="${x2}" y2="${e}" stroke-width="${sw}"/>`;if(x2-x1>24)g+=`<line class="flow" x1="${x1+4}" y1="${e}" x2="${x2-4}" y2="${e}"/>`;lab((x1+x2)/2,r0,el.s,'lbc');if(el.sub)lab((x1+x2)/2,r1,el.sub,'')}
+    else if(el.t==='arr'){const x1=X(el.a)+(m?8:13),x2=X(el.b)-(m?3:4);g+=`<g class="fade" style="--d:.9s"><line class="arr" x1="${x1}" y1="${e}" x2="${x2-7}" y2="${e}"/><path class="arh" d="M${x2} ${e}l-9 -5v10z"/></g>`}
+    else if(el.t==='rep'){const s=m?3.5:5;for(let i=0;i<el.n;i++){const x=X(el.a+(el.b-el.a)*i/(el.n-1));g+=`<path class="xs pop" style="--d:${(i*.06).toFixed(2)}s" d="M${x-s} ${e-s}L${x+s} ${e+s}M${x+s} ${e-s}L${x-s} ${e+s}"/>`}lab(X((el.a+el.b)/2),r0,el.s,'lbc')}
+    else if(el.t==='x'){const x=X(el.at),s=m?6:9;g+=`<path class="xm ${el.ink?'xk':''} pop" style="--d:${el.ink?'.85s':'.45s'}" d="M${x-s} ${e-s}L${x+s} ${e+s}M${x+s} ${e-s}L${x-s} ${e+s}"/>`;lab(x,el.row?r1:r0,el.s,el.ink?'lb':'lbc')}
+    else if(el.t==='dot'){const x=X(el.at);g+=`<circle class="dot pop" cx="${x}" cy="${e}" r="${m?4:6}"/>`;lab(x,r1,el.s,'lb')}
+  });
+  if(!m)L.push(`<text x="${pad}" y="${b1}">Past</text>`,`<text class="lb" x="${X(50)}" y="${b1}" text-anchor="middle">Now</text>`,`<text x="${w-pad}" y="${b1}" text-anchor="end">Future</text>`);
+  svg.setAttribute('viewBox',`0 0 ${w} ${H}`);
+  svg.innerHTML=g+L.join('');
+  svg.classList.toggle('anim',!!o.anim);
+  if(!m)svg.querySelectorAll('text').forEach(t=>{const b=t.getBBox();let dx=0;if(b.x<2)dx=2-b.x;else if(b.x+b.width>w-2)dx=w-2-b.x-b.width;if(dx)t.setAttribute('x',(+t.getAttribute('x')+dx).toFixed(1))});
+}
+
+/* ---------- overview ---------- */
+function renderGrid(){
+  const times=['past','present','future'];
+  let h='<div class="gh"></div>'+times.map(k=>`<div class="gh"><h3>${TIME[k].n}</h3><p>${TIME[k].i} · ${TIME[k].x}</p></div>`).join('');
+  ['simple','cont','perf','pc'].forEach(a=>{
+    const A=ASP[a];
+    h+=`<div class="rh ${A.k}"><h3>${A.n}</h3><div class="fm">${A.p.map(fm).join('<i>/</i>')}</div><p>${A.m}</p></div>`;
+    times.forEach(tm=>{const t=T.find(x=>x.asp===a&&x.time===tm);
+      h+=`<a class="card ${A.k}" href="#${t.id}"><div class="t"><h4>${t.name}</h4><span class="tm">${TIME[tm].i}</span></div><p class="nk">${t.nick}</p><svg class="tl mini" data-id="${t.id}" aria-hidden="true"></svg><div class="fm">${fm(t.f.pos)}</div><p class="ex">${hl(t.ex0)}</p><span class="go">Lihat detail →</span></a>`});
+  });
+  grid.innerHTML=h;
+  grid.querySelectorAll('svg.mini').forEach(s=>mount(s,byId[s.dataset.id].tl,true,false));
+}
+
+/* ---------- sentence builder ---------- */
+function sent(t,sk,vi,kind,c,g){
+  const S=SUBJ[sk],V=VB[vi],fut=t.time==='future',gt=g&&fut;
+  let aux=[],main;
+  if(t.asp==='simple'){
+    if(t.time==='present'){if(kind==='pos')main=S.t3?V[1]:V[0];else{aux=[S.t3?'does':'do'];main=V[0]}}
+    else if(t.time==='past'){if(kind==='pos')main=V[2];else{aux=['did'];main=V[0]}}
+    else{aux=gt?[S.be,'going to']:['will'];main=V[0]}
+  }else{
+    if(fut)aux=gt?[S.be,'going to']:['will'];
+    if(t.asp==='perf'||t.asp==='pc')aux.push(fut?'have':t.time==='past'?'had':S.hv);
+    if(t.asp==='cont')aux.push(fut?'be':t.time==='past'?S.bp:S.be);
+    if(t.asp==='pc')aux.push('been');
+    main=t.asp==='perf'?V[3]:V[4];
+  }
+  const pp=t.id==='present-perfect',tk=[];
+  if(kind==='q'){tk.push([aux[0],'a'],[sk==='I'?'I':sk.toLowerCase(),'s']);aux.slice(1).forEach(x=>tk.push([x,'a']))}
+  else{tk.push([sk,'s']);if(aux.length){tk.push([aux[0],'a']);if(kind==='neg')tk.push(['not','n']);aux.slice(1).forEach(x=>tk.push([x,'a']))}}
+  if(pp&&kind==='pos')tk.push(['already','t']);
+  tk.push([main,'v'],[V[5],'o']);
+  if(pp){if(kind!=='pos')tk.push(['yet','t'])}else tk.push([t.tp,'t']);
+  if(c&&kind!=='q'){
+    if(kind==='neg'){const i=tk.findIndex(x=>x[0]==='not'),p=tk[i-1][0];if(p==='am')tk.splice(0,2,[tk[0][0]+'<span class="w a">’m</span>','s']);else if(NEG[p])tk.splice(i-1,2,[NEG[p],'n'])}
+    else if(tk[1]&&tk[1][1]==='a'&&POS[tk[1][0]])tk.splice(0,2,[tk[0][0]+`<span class="w a">${POS[tk[1][0]]}</span>`,'s']);
+  }
+  tk[0][0]=cap(tk[0][0]);
+  return tk.map(([w,k])=>`<span class="w ${k}">${w}</span>`).join(' ')+(kind==='q'?'?':'.');
+}
+function renderB(){
+  const bo=$('bo');if(!bo)return;const t=byId[cur];
+  bo.innerHTML=[['+','pos'],['−','neg'],['?','q']].map(([k,kind])=>`<div><span class="k">(${k})</span><span>${sent(t,st.s,st.v,kind,st.c,st.g)}</span></div>`).join('');
+}
+
+/* ---------- detail ---------- */
+const frows=f=>[['(+) Positif',f.pos],['(−) Negatif',f.neg],['(?) Tanya',f.q]].map(([l,s])=>`<div class="frow"><span>${l}</span><span class="fm">${fm(s)}</span></div>`).join('');
+function renderDetail(id){
+  const t=byId[id],A=ASP[t.asp],i=T.indexOf(t),prev=T[(i+11)%12],next=T[(i+1)%12];
+  pick.innerHTML=T.map(x=>`<a class="${ASP[x.asp].k}" href="#${x.id}"${x.id===id?' aria-current="page"':''}>${x.name}</a>`).join('');
+  det.className=A.k;
+  det.innerHTML=`
+  <div class="hero">
+    <div>
+      <h2>${t.name}</h2>
+      <div class="chips"><span class="chip c">${A.n}</span><span class="chip">${TIME[t.time].n} · ${TIME[t.time].i}</span>${t.alt?`<span class="chip">juga disebut ${t.alt}</span>`:''}</div>
+      <p class="nick">${t.nick}</p>
+      <p class="gist">${t.gist}</p>
+    </div>
+    <div class="tlbox"><div class="hd"><strong>Timeline</strong><button class="btn" id="replay" type="button">Putar ulang ↻</button></div><svg class="tl big" role="img" aria-label="Timeline ${t.name}"></svg><p class="cap">${t.cap}</p></div>
+  </div>
+  <section class="sec"><h3>Rumus</h3><div class="frm">${frows(t.f)}<div class="frow"><span>Jawaban singkat</span><span>${t.f.short}</span></div></div>
+  ${t.f2?`<h4 class="f2h">${t.f2.h}</h4><div class="frm">${frows(t.f2)}</div>`:''}</section>
+  <section class="sec"><h3>Coba buat kalimat sendiri</h3><div class="bld"><div class="bc">
+    <label>Subjek<select id="bs">${Object.keys(SUBJ).map(k=>`<option>${k}</option>`).join('')}</select></label>
+    <label>Kata kerja<select id="bv">${VB.map((v,j)=>`<option value="${j}">${v[0]} ${v[5]} (${v[2]}, ${v[3]})</option>`).join('')}</select></label>
+    <label class="ck"><input type="checkbox" id="bc"> Bentuk singkat (don’t, I’m)</label>
+    ${t.time==='future'?'<label class="ck"><input type="checkbox" id="bg"> Pakai be going to</label>':''}
+  </div><div class="bo" id="bo" aria-live="polite"></div>
+  <p class="hint">Berwarna = kata bantu · bergaris bawah = kata kerja utama · miring = keterangan waktu yang cocok untuk tense ini.</p></div></section>
+  <section class="sec"><h3>Kapan dipakai</h3><div class="uses">${t.uses.map(u=>`<div class="use"><h4>${u.h}</h4>${u.d?`<p class="d">${u.d}</p>`:''}<ul>${u.ex.map(([en,idn])=>`<li><div class="en ex">${hl(en)}</div><div class="id">${idn}</div></li>`).join('')}</ul></div>`).join('')}</div></section>
+  <section class="sec two"><div><h3>Kata kunci waktu</h3><div class="sig">${t.sig.map(s=>`<span>${s}</span>`).join('')}</div></div><div><h3>Tips IELTS</h3><div class="ielts ex">${hl(t.ielts)}</div></div></section>
+  <section class="sec"><h3>Kesalahan umum</h3><div class="errs">${t.err.map(([a,b,c])=>`<div class="err"><span class="w0">✗ <s>${a}</s></span><span class="w1">✓ ${b}</span><span class="y">${c}</span></div>`).join('')}</div></section>
+  ${t.note?`<section class="sec note"><h3>${t.note.h}</h3><ul>${t.note.it.map(x=>`<li>${x}</li>`).join('')}</ul></section>`:''}
+  <section class="sec"><h3>Sering tertukar dengan</h3><div class="rel">${t.rel.map(([rid,why])=>`<a class="${ASP[byId[rid].asp].k}" href="#${rid}"><strong>${byId[rid].name}</strong><span>${why}</span></a>`).join('')}<a href="#bandingkan"><strong>Semua perbandingan</strong><span>Lihat timeline berdampingan →</span></a></div></section>
+  <nav class="pn" aria-label="Tense lain"><a href="#${prev.id}"><small>← Sebelumnya</small>${prev.name}</a><a href="#${next.id}" style="text-align:right"><small>Berikutnya →</small>${next.name}</a></nav>`;
+  sweep();
+  mount(det.querySelector('svg.big'),t.tl,false,true);
+  $('bs').value=st.s;$('bv').value=String(st.v);$('bc').checked=st.c;if($('bg'))$('bg').checked=st.g;
+  renderB();
+}
+
+/* ---------- compare ---------- */
+function renderCmp(){
+  cmp.innerHTML=CMP.map(p=>`<article class="pair"><h3>${p.h}</h3><p>${p.r}</p><div class="sides">${p.s.map(s=>{const t=byId[s.id];return `<div class="side ${ASP[t.asp].k}"><h4><a href="#${s.id}">${s.n||t.name} →</a></h4><svg class="tl cmp" aria-hidden="true"></svg><p class="en ex">${hl(s.en)}</p><p class="id">${s.d}</p></div>`}).join('')}</div></article>`).join('');
+  const svgs=cmp.querySelectorAll('svg.cmp');let k=0;
+  CMP.forEach(p=>p.s.forEach(s=>mount(svgs[k++],s.tl,false,false)));
+}
+
+/* ---------- quiz ---------- */
+function qHTML(i){
+  const x=QZ[i],c=ans[i],done=c!==undefined,parts=x.o[x.a].split(' … ');let n=0;
+  const qq=x.q.replace(/___/g,()=>`<span class="bl">${done?parts[n++]||'':'&nbsp;'}</span>`);
+  return `<div class="q" id="q${i}"><div class="qn">Soal ${i+1} dari ${QZ.length}</div><p class="qq">${qq}</p><div class="opts">${x.o.map((o,j)=>`<button type="button" data-q="${i}" data-o="${j}"${done?' disabled':''} class="${done?(j===x.a?'ok':j===c?'no':''):''}">${o}</button>`).join('')}</div>${done?`<p class="fb ${c===x.a?'good':'bad'}"><strong>${c===x.a?'Benar!':'Belum tepat.'}</strong> ${x.e} <a href="#${x.t}">Pelajari ${byId[x.t].name} →</a></p>`:''}</div>`;
+}
+function upScore(){
+  const keys=Object.keys(ans),k=keys.filter(i=>QZ[i].a===ans[i]).length;
+  score.innerHTML=`<b>${k}</b> benar · ${keys.length} dari ${QZ.length} soal dijawab`;
+}
+function renderQ(){quiz.innerHTML=QZ.map((_,i)=>qHTML(i)).join('');upScore()}
+
+/* ---------- routing & events ---------- */
+const VIEWS=['ringkasan','bandingkan','latihan'];
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));let v='ringkasan';
+  if(byId[h]){v='detail';if(h!==cur||!det.innerHTML){cur=h;renderDetail(h)}}
+  else if(h==='detail'){v='detail';if(!det.innerHTML)renderDetail(cur)}
+  else if(VIEWS.includes(h))v=h;
+  document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);
+  document.querySelectorAll('.tabs a').forEach(a=>a.dataset.tab===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  $('tab-detail').href='#'+cur;
+  window.scrollTo(0,0);
+  const on=pick.querySelector('[aria-current]');
+  if(v==='detail'&&on)pick.scrollLeft=on.offsetLeft-pick.offsetLeft-(pick.clientWidth-on.offsetWidth)/2;
+}
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-q]');
+  if(b){const i=+b.dataset.q;if(ans[i]===undefined){ans[i]=+b.dataset.o;$('q'+i).outerHTML=qHTML(i);upScore()}return}
+  if(e.target.closest('#replay')){const s=det.querySelector('svg.big');if(s)draw(s,true);return}
+  if(e.target.closest('#qreset')){ans={};renderQ();quiz.scrollIntoView({block:'start'})}
+});
+det.addEventListener('change',e=>{
+  const id=e.target.id;
+  if(id==='bs')st.s=e.target.value;else if(id==='bv')st.v=+e.target.value;else if(id==='bc')st.c=e.target.checked;else if(id==='bg')st.g=e.target.checked;else return;
+  renderB();
+});
+addEventListener('claude:export',e=>e.detail.setRows('#grid',T.map(t=>({'Tense':t.name,'Aspek':ASP[t.asp].n,'Waktu':TIME[t.time].n,'Positif':t.f.pos,'Negatif':t.f.neg,'Tanya':t.f.q,'Fungsi':t.gist,'Contoh':strip(t.ex0)}))));
+
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({st,ans,cur}));
+function start(d){
+  d=d||{};
+  if(d.st)Object.assign(st,d.st);
+  if(d.ans)for(const k in d.ans)ans[+k]=d.ans[k];
+  if(d.cur&&byId[d.cur])cur=d.cur;
+  renderGrid();renderCmp();renderQ();route();
+}
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+</body>
+</html>
