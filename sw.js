@@ -1,4 +1,4 @@
-const CACHE_NAME = 'english-journey-v2';
+const CACHE_NAME = 'english-journey-v3';
 const urlsToCache = [
   '/',
   '/index.html',
@@ -6,7 +6,7 @@ const urlsToCache = [
   '/grammar/quiz2.html',
   '/grammar/quiz3.html',
   '/grammar/reference-links.js',
-  '/12%20tense%20Bahasa%20Inggris.html',
+  '/12-tenses.html',
   '/icons/icon-192x192.png',
   '/icons/icon-512x512.png'
 ];

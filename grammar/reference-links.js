@@ -8,7 +8,7 @@
  * logic itself does not need to change.
  */
 (function () {
-    var REF = '../12%20tense%20Bahasa%20Inggris.html';
+    var REF = '../12-tenses.html';
 
     var NAMES = {
         'present-simple': 'Simple Present',
