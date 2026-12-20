@@ -1,4 +1,4 @@
-const CACHE_NAME = 'english-journey-v3';
+const CACHE_NAME = 'english-journey-v4';
 const urlsToCache = [
   '/',
   '/index.html',

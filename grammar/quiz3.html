@@ -337,7 +337,7 @@
                 <p class="question" id="questionText">Question goes here?</p>
                 <div class="options" id="options"></div>
                 <div class="explanation" id="explanation">
-                    <h4>Explanation:</h4>
+                    <h4>Penjelasan:</h4>
                     <p id="explanationText"></p>
                     <div class="formula" id="formulaText"></div>
                 </div>
@@ -359,490 +359,465 @@
 
     <script>
         const questions = [
-            // Professional Emails (10 questions)
+            // Professional Email (10 questions)
             {
                 tense: "Professional Email",
-                context: "You are writing an email to request a meeting with your manager.",
-                question: "Choose the most appropriate opening: _____",
-                options: [
-                    "Hey, can we meet?",
-                    "I would like to request a meeting at your earliest convenience.",
-                    "I want to meet you now.",
-                    "We need to talk soon."
-                ],
+                context: "You are introducing yourself to a new client by email.",
+                question: "Choose the most appropriate first sentence: _____",
+                options: ["Hi, I'm the new guy.", "My name is Sari, and I will be your account manager from now on.", "I am your account manager, OK?", "Me Sari, new account manager."],
                 correct: 1,
-                explanation: "Professional emails require formal language. 'Would like to' is more polite than 'want to'.",
-                formula: "Formal request: would like to + verb"
+                explanation: "Perkenalan formal memakai kalimat lengkap. 'I will be your account manager' memakai Simple Future (will + V1) untuk peran yang dimulai sekarang ke depan.",
+                formula: "Introducing yourself: My name is..., and I will be..."
             },
             {
                 tense: "Professional Email",
-                context: "You need to follow up on a proposal you sent last week.",
-                question: "Complete the sentence: I _____ to follow up on the proposal I sent last week.",
-                options: ["write", "am writing", "wrote", "have written"],
-                correct: 1,
-                explanation: "Present continuous is used to state the purpose of the current email.",
-                formula: "Purpose of email: am/is/are writing to..."
+                context: "You are replying to a client's question about prices.",
+                question: "Thank you for your email. Our prices _____ on the attached price list.",
+                options: ["listed", "list", "are listing", "are listed"],
+                correct: 3,
+                explanation: "Harga tidak bisa 'mendaftar' sendiri, jadi pakai present simple pasif: are + V3 (are listed).",
+                formula: "Passive voice: am/is/are + V3"
             },
             {
                 tense: "Professional Email",
-                context: "You are apologizing for a delayed response.",
-                question: "Which is the most professional apology? _____",
-                options: [
-                    "Sorry for the late reply.",
-                    "I apologize for the delayed response.",
-                    "My bad for not replying sooner.",
-                    "Oops, forgot to reply!"
-                ],
+                context: "You are informing your team that the office will be closed.",
+                question: "Please be informed that the office _____ closed next Monday for the national holiday.",
+                options: ["was", "will be", "has been", "is be"],
                 correct: 1,
-                explanation: "In formal emails, 'I apologize for' is more professional than 'sorry for'.",
-                formula: "Formal apology: I apologize for + noun/gerund"
+                explanation: "'Next Monday' adalah masa depan, jadi Simple Future: will be + closed.",
+                formula: "Future announcement: will be + adjective/V3"
             },
             {
                 tense: "Professional Email",
-                context: "You are confirming a meeting scheduled for next Tuesday.",
-                question: "This email is to confirm that the meeting _____ on Tuesday at 2 PM.",
-                options: ["takes place", "will take place", "is taking place", "took place"],
-                correct: 1,
-                explanation: "'Will take place' is appropriate for confirming scheduled future events.",
-                formula: "Future arrangements: will + verb"
-            },
-            {
-                tense: "Professional Email",
-                context: "You want to politely ask for information about a project.",
-                question: "Choose the most polite request: _____",
-                options: [
-                    "Send me the project details.",
-                    "I need the project details now.",
-                    "Could you please provide the project details?",
-                    "Give me information about the project."
-                ],
+                context: "You are asking a supplier to send a price quotation.",
+                question: "I would be grateful if you _____ send us a quotation for 200 units by Thursday.",
+                options: ["can", "will", "could", "are"],
                 correct: 2,
-                explanation: "'Could you please' is a polite way to make requests in professional emails.",
-                formula: "Polite request: Could you please + verb?"
+                explanation: "Setelah 'I would be grateful if', modal yang tepat dan sopan adalah 'could' (bentuk past dari 'can'), seperti pola second conditional.",
+                formula: "Polite request: I would be grateful if you could + V1"
             },
             {
                 tense: "Professional Email",
-                context: "You are declining an invitation to a business event.",
-                question: "Unfortunately, I _____ attend the event due to a prior commitment.",
-                options: ["can't", "am not able to", "will not be able to", "don't"],
+                context: "You are telling a client that their order has been sent.",
+                question: "I am pleased to inform you that your order _____ this morning.",
+                options: ["ships", "is shipping", "has shipped", "was shipped"],
+                correct: 3,
+                explanation: "'This morning' (sudah lewat) dan pesanan dikirim oleh orang lain, jadi past simple pasif: was + V3 (was shipped).",
+                formula: "Past simple passive: was/were + V3"
+            },
+            {
+                tense: "Professional Email",
+                context: "You missed a colleague's phone call and are writing back.",
+                question: "I apologize for missing your call; I _____ a presentation at the time.",
+                options: ["was giving", "gave", "have given", "give"],
+                correct: 0,
+                explanation: "Aksi yang sedang berlangsung saat telepon masuk ('at the time') memakai Past Continuous: was giving.",
+                formula: "Action in progress: was/were + V-ing"
+            },
+            {
+                tense: "Professional Email",
+                context: "You are giving your manager an update on a task.",
+                question: "I _____ the first draft of the report, and I will send it to you this afternoon.",
+                options: ["have finished", "finish", "am finishing", "had finished"],
+                correct: 0,
+                explanation: "Pekerjaan yang sudah selesai dan relevan sekarang (siap dikirim) memakai Present Perfect: have finished.",
+                formula: "Update: have/has + V3"
+            },
+            {
+                tense: "Professional Email",
+                context: "You need more time to complete a task.",
+                question: "Would it be possible _____ the deadline until next Wednesday?",
+                options: ["extend", "extending", "to extend", "extended"],
                 correct: 2,
-                explanation: "'Will not be able to' is formal and indicates future inability.",
-                formula: "Formal decline: will not be able to + verb"
+                explanation: "Pola sopan 'Would it be possible' diikuti to-infinitive: to + V1 (to extend).",
+                formula: "Would it be possible + to + V1?"
             },
             {
                 tense: "Professional Email",
-                context: "You are thanking a colleague for their help with a presentation.",
-                question: "I _____ like to express my gratitude for your assistance.",
-                options: ["will", "would", "could", "should"],
-                correct: 1,
-                explanation: "'Would like to' expresses polite intention in formal writing.",
-                formula: "Expressing gratitude: would like to + verb"
+                context: "You are ending an email and offering more help.",
+                question: "If you _____ any further questions, please do not hesitate to contact me.",
+                options: ["will have", "had", "having", "have"],
+                correct: 3,
+                explanation: "Dalam if-clause untuk kemungkinan nyata, pakai present simple (have), bukan 'will have'.",
+                formula: "If + present simple, imperative"
             },
             {
                 tense: "Professional Email",
-                context: "You need to inform your team about a deadline change.",
-                question: "Please note that the deadline _____ to Friday.",
-                options: ["changed", "has been changed", "is changing", "changes"],
-                correct: 1,
-                explanation: "Present perfect passive is used to announce recent changes with current relevance.",
-                formula: "Announcing changes: has/have been + V3"
+                context: "You are reminding a colleague about tomorrow's meeting.",
+                question: "Just a quick reminder that we _____ the budget meeting tomorrow at 10 AM.",
+                options: ["are having", "had", "have had", "were having"],
+                correct: 0,
+                explanation: "Rencana yang sudah diatur untuk masa depan dekat memakai Present Continuous: are having.",
+                formula: "Future arrangement: am/is/are + V-ing"
             },
-            {
-                tense: "Professional Email",
-                context: "You are ending an email and expecting a reply.",
-                question: "Choose the most appropriate closing: _____",
-                options: [
-                    "Reply ASAP!",
-                    "I look forward to hearing from you.",
-                    "Write back when you can.",
-                    "Waiting for your answer."
-                ],
-                correct: 1,
-                explanation: "'I look forward to' is the standard professional closing expecting a response.",
-                formula: "Professional closing: I look forward to + gerund"
-            },
-            {
-                tense: "Professional Email",
-                context: "You are attaching documents to an email.",
-                question: "Please find _____ the requested documents.",
-                options: ["attach", "attached", "attaching", "attachment"],
-                correct: 1,
-                explanation: "'Please find attached' is the standard phrase for email attachments.",
-                formula: "Attachments: Please find attached..."
-            },
-
             // Academic Writing (10 questions)
             {
                 tense: "Academic Writing",
-                context: "You are writing the introduction to a research paper.",
-                question: "This study _____ the effects of climate change on agriculture.",
-                options: ["examines", "is examining", "examined", "will examine"],
-                correct: 0,
-                explanation: "Present simple is used in academic writing to describe what a study does.",
-                formula: "Describing research: present simple"
+                context: "You are writing the introduction of a research paper.",
+                question: "The aim of this research _____ to identify factors that influence student motivation.",
+                options: ["have been", "was being", "are", "is"],
+                correct: 3,
+                explanation: "Tujuan penelitian dinyatakan dengan present simple. Subjeknya 'the aim' (tunggal), jadi 'is'.",
+                formula: "Stating aims: present simple"
             },
             {
                 tense: "Academic Writing",
-                context: "You are referring to previous research in your literature review.",
-                question: "Smith (2020) _____ that social media affects mental health.",
-                options: ["argues", "argued", "has argued", "is arguing"],
-                correct: 0,
-                explanation: "Present simple is used to cite ongoing relevance of previous research.",
-                formula: "Citing sources: Author (year) + present simple"
-            },
-            {
-                tense: "Academic Writing",
-                context: "You are describing the methodology of your experiment.",
-                question: "The participants _____ randomly assigned to two groups.",
-                options: ["are", "were", "have been", "had been"],
+                context: "You are reviewing previous studies in a literature review.",
+                question: "Several researchers _____ the link between sleep and memory over the past decade.",
+                options: ["investigate", "have investigated", "are investigating", "had investigated"],
                 correct: 1,
-                explanation: "Past simple passive is used to describe completed methodology.",
+                explanation: "'Over the past decade' (sampai sekarang) memakai Present Perfect: have investigated.",
+                formula: "Research up to now: have/has + V3"
+            },
+            {
+                tense: "Academic Writing",
+                context: "You are describing how the data was collected.",
+                question: "Questionnaires _____ to 300 students at five universities.",
+                options: ["were distributed", "distributed", "are distributing", "have distributing"],
+                correct: 0,
+                explanation: "Metodologi yang sudah selesai dilakukan ditulis dengan past simple pasif: were + V3 (were distributed).",
                 formula: "Methodology: was/were + V3 (passive)"
             },
             {
                 tense: "Academic Writing",
-                context: "You are presenting your findings in the results section.",
-                question: "The results _____ that there is a significant correlation.",
-                options: ["show", "showed", "are showing", "have showed"],
-                correct: 0,
-                explanation: "Present simple is often used to present results that remain valid.",
-                formula: "Presenting results: present simple"
-            },
-            {
-                tense: "Academic Writing",
-                context: "You are making a recommendation in your conclusion.",
-                question: "Further research _____ be conducted to verify these findings.",
-                options: ["can", "will", "should", "must"],
+                context: "You are reporting a finding in the results section.",
+                question: "As shown in Table 2, the average score _____ by 15% after the training.",
+                options: ["increases", "has increase", "increased", "is increasing"],
                 correct: 2,
-                explanation: "'Should' is used for academic recommendations.",
-                formula: "Recommendations: should + be + V3"
+                explanation: "Hasil dari penelitian yang sudah selesai ('after the training') dilaporkan dengan past simple: increased.",
+                formula: "Reporting completed results: past simple"
             },
             {
                 tense: "Academic Writing",
-                context: "You are describing a general truth in your paper.",
-                question: "Water _____ at 100 degrees Celsius at sea level.",
-                options: ["boils", "is boiling", "boiled", "has boiled"],
+                context: "You are comparing your findings with earlier research.",
+                question: "These results _____ consistent with those of Rahman (2018).",
+                options: ["are", "is", "were being", "be"],
                 correct: 0,
-                explanation: "Present simple is used for scientific facts and general truths.",
-                formula: "Scientific facts: present simple"
+                explanation: "Perbandingan yang berlaku sekarang memakai present simple. 'These results' jamak, jadi 'are'.",
+                formula: "Comparing findings: present simple"
             },
             {
                 tense: "Academic Writing",
-                context: "You are discussing limitations of your study.",
-                question: "A larger sample size _____ have provided more reliable results.",
-                options: ["will", "would", "could", "should"],
+                context: "You are pointing out a limitation of your study.",
+                question: "The findings of this study _____ not be generalized to all schools because the sample was small.",
+                options: ["are", "may", "did", "have"],
                 correct: 1,
-                explanation: "'Would have' expresses hypothetical past outcomes in academic writing.",
-                formula: "Hypothetical: would have + V3"
+                explanation: "Tulisan akademik memakai modal 'may' untuk hedging (tidak terlalu memastikan): may not be + V3 (pasif).",
+                formula: "Hedging: may + be + V3"
             },
             {
                 tense: "Academic Writing",
-                context: "You are introducing a quote in your essay.",
-                question: "As Johnson (2019) _____, 'Education is the key to success.'",
-                options: ["states", "stated", "has stated", "is stating"],
-                correct: 0,
-                explanation: "Present simple is used to introduce quotes from academic sources.",
-                formula: "Introducing quotes: As Author states/argues/notes..."
+                context: "You are explaining a widely accepted fact.",
+                question: "Regular exercise _____ the risk of heart disease.",
+                options: ["reduced", "is reducing", "has reduce", "reduces"],
+                correct: 3,
+                explanation: "Kebenaran umum memakai present simple. 'Regular exercise' tunggal, jadi reduces.",
+                formula: "General truths: present simple"
             },
             {
                 tense: "Academic Writing",
-                context: "You are making a comparison between two theories.",
-                question: "Theory A _____ from Theory B in several key aspects.",
-                options: ["differ", "differs", "differed", "is differing"],
-                correct: 1,
-                explanation: "Present simple for stating current differences between concepts.",
-                formula: "Comparisons: present simple"
-            },
-            {
-                tense: "Academic Writing",
-                context: "You are writing about historical events in your paper.",
-                question: "The Industrial Revolution _____ in Britain in the 18th century.",
-                options: ["begins", "began", "has begun", "was beginning"],
-                correct: 1,
-                explanation: "Past simple is used for completed historical events.",
+                context: "You are referring to a historical discovery.",
+                question: "In 1928, Alexander Fleming _____ penicillin.",
+                options: ["discovers", "has discovered", "had discovered", "discovered"],
+                correct: 3,
+                explanation: "Peristiwa sejarah dengan tahun yang jelas memakai past simple: discovered.",
                 formula: "Historical events: past simple"
             },
-
-            // Cover Letters (8 questions)
+            {
+                tense: "Academic Writing",
+                context: "You are writing the conclusion and suggesting future work.",
+                question: "Future studies _____ examine the long-term effects of this program.",
+                options: ["are", "had", "should", "did"],
+                correct: 2,
+                explanation: "Rekomendasi dalam tulisan akademik memakai modal 'should' + V1.",
+                formula: "Recommendations: should + V1"
+            },
+            {
+                tense: "Academic Writing",
+                context: "You are paraphrasing a source in your essay.",
+                question: "According to the World Bank (2023), poverty in the region _____ steadily since 2010.",
+                options: ["declines", "has declined", "declined", "is declining"],
+                correct: 1,
+                explanation: "'Since 2010' (sampai sekarang) memakai Present Perfect: has declined.",
+                formula: "Trend up to now: has/have + V3 + since"
+            },
+            // Cover Letter (8 questions)
             {
                 tense: "Cover Letter",
-                context: "You are applying for a marketing position.",
-                question: "I am writing to apply for the Marketing Manager position that _____ on your website.",
-                options: ["advertises", "was advertised", "has advertised", "is advertising"],
+                context: "You are explaining where you found the job vacancy.",
+                question: "I _____ about this vacancy from your company's LinkedIn page last week.",
+                options: ["learn", "learned", "have learned", "am learning"],
                 correct: 1,
-                explanation: "Past simple passive describes where you saw the job posting.",
-                formula: "Job application opening: was advertised"
+                explanation: "'Last week' adalah waktu lampau yang spesifik, jadi Simple Past: learned.",
+                formula: "Past action with time marker: past simple"
             },
             {
                 tense: "Cover Letter",
-                context: "You want to highlight your relevant experience.",
-                question: "I _____ in marketing for over five years.",
+                context: "You are describing your education.",
+                question: "I _____ from Universitas Gadjah Mada in 2021 with a degree in Computer Science.",
+                options: ["graduated", "graduate", "have graduated", "am graduating"],
+                correct: 0,
+                explanation: "Tahun lulus yang jelas (2021) memakai Simple Past: graduated.",
+                formula: "Education: past simple + year"
+            },
+            {
+                tense: "Cover Letter",
+                context: "You are describing your work experience up to now.",
+                question: "Since then, I _____ as a front-end developer for two technology companies.",
                 options: ["work", "worked", "have worked", "am working"],
                 correct: 2,
-                explanation: "Present perfect emphasizes experience continuing to the present.",
-                formula: "Experience: have + V3 + for + duration"
+                explanation: "'Since then' (dari saat itu sampai sekarang) memakai Present Perfect: have worked.",
+                formula: "Experience up to now: have/has + V3"
             },
             {
                 tense: "Cover Letter",
-                context: "You are describing your current responsibilities.",
-                question: "In my current role, I _____ a team of ten professionals.",
-                options: ["manage", "managed", "have managed", "am managing"],
-                correct: 0,
-                explanation: "Present simple describes current, ongoing responsibilities.",
-                formula: "Current duties: present simple"
-            },
-            {
-                tense: "Cover Letter",
-                context: "You want to express enthusiasm for the position.",
-                question: "I _____ excited about the opportunity to contribute to your team.",
-                options: ["am", "was", "will be", "have been"],
-                correct: 0,
-                explanation: "Present simple 'am' expresses current enthusiasm.",
-                formula: "Expressing enthusiasm: am + adjective"
+                context: "You are describing your current job.",
+                question: "Currently, I _____ responsible for designing user interfaces for mobile apps.",
+                options: ["was", "have been", "be", "am"],
+                correct: 3,
+                explanation: "Tanggung jawab saat ini ('currently') memakai present simple: am responsible.",
+                formula: "Current role: present simple (am/is/are)"
             },
             {
                 tense: "Cover Letter",
                 context: "You are describing a past achievement.",
-                question: "In my previous role, I _____ sales by 30% within one year.",
-                options: ["increase", "increased", "have increased", "was increasing"],
-                correct: 1,
-                explanation: "Past simple is used for specific achievements in previous positions.",
+                question: "Last year, my team _____ an app that now has over 50,000 users.",
+                options: ["launches", "has launched", "was launching", "launched"],
+                correct: 3,
+                explanation: "'Last year' menandakan Simple Past: launched. Present Perfect tidak dipakai dengan waktu lampau yang spesifik.",
                 formula: "Past achievements: past simple"
             },
             {
                 tense: "Cover Letter",
-                context: "You want to express what you can offer the company.",
-                question: "I believe I _____ a valuable asset to your organization.",
-                options: ["am", "will be", "would be", "have been"],
+                context: "You are explaining why you want the job.",
+                question: "I _____ like to join your company because I admire your focus on education.",
+                options: ["will", "am", "would", "should"],
                 correct: 2,
-                explanation: "'Would be' shows confident yet humble assertion about potential.",
-                formula: "Potential contribution: would be + noun"
+                explanation: "'Would like to' adalah cara sopan untuk menyatakan keinginan dalam surat formal.",
+                formula: "Polite wish: would like to + V1"
             },
             {
                 tense: "Cover Letter",
-                context: "You are closing the letter and requesting an interview.",
-                question: "I _____ appreciate the opportunity to discuss my qualifications.",
-                options: ["will", "would", "could", "should"],
+                context: "You are offering to talk more about your skills.",
+                question: "I _____ happy to discuss how my skills can benefit your team.",
+                options: ["would have been", "would be", "will have", "am being"],
                 correct: 1,
-                explanation: "'Would appreciate' is polite and professional for requests.",
-                formula: "Polite request: would appreciate + noun"
+                explanation: "'Would be happy to' adalah ungkapan sopan untuk menawarkan sesuatu. 'Would have been' merujuk ke masa lalu, jadi tidak cocok.",
+                formula: "Polite offer: would be + adjective"
             },
             {
                 tense: "Cover Letter",
-                context: "You mention when you are available to start.",
-                question: "I _____ available to start from January 15th.",
-                options: ["am", "will be", "would be", "have been"],
+                context: "You are closing your cover letter.",
+                question: "Thank you for _____ my application.",
+                options: ["considering", "consider", "to consider", "considered"],
+                correct: 0,
+                explanation: "Setelah preposisi 'for', kata kerja memakai bentuk -ing (gerund): considering.",
+                formula: "Thank you for + V-ing (gerund)"
+            },
+            // Complaint Letter (7 questions)
+            {
+                tense: "Complaint Letter",
+                context: "You are complaining about a hotel room you stayed in.",
+                question: "When we _____ into our room, we found that the air conditioner did not work.",
+                options: ["checked", "check", "have checked", "are checking"],
+                correct: 0,
+                explanation: "Rangkaian kejadian di masa lalu ('found', 'did not work') memakai Simple Past: checked.",
+                formula: "Past events: past simple"
+            },
+            {
+                tense: "Complaint Letter",
+                context: "You are complaining about a late delivery.",
+                question: "I ordered a washing machine three weeks ago, but it _____ yet.",
+                options: ["hasn't arrived", "didn't arrive", "doesn't arrive", "isn't arriving"],
+                correct: 0,
+                explanation: "'Yet' dalam kalimat negatif memakai Present Perfect: hasn't arrived.",
+                formula: "Not yet: hasn't/haven't + V3 + yet"
+            },
+            {
+                tense: "Complaint Letter",
+                context: "You are explaining how long a problem has continued.",
+                question: "My internet connection _____ off and on for the past two weeks.",
+                options: ["cuts", "cut", "has been cutting", "is cut"],
+                correct: 2,
+                explanation: "Masalah berulang yang berlangsung sampai sekarang ('for the past two weeks') memakai Present Perfect Continuous: has been cutting.",
+                formula: "Ongoing problem: has/have been + V-ing"
+            },
+            {
+                tense: "Complaint Letter",
+                context: "You are describing what happened when you contacted the store.",
+                question: "When I called the store, the staff member _____ rude and refused to help.",
+                options: ["is", "has been", "will be", "was"],
+                correct: 3,
+                explanation: "Kejadian di masa lalu ('called', 'refused') memakai Simple Past: was.",
+                formula: "Past experience: was/were + adjective"
+            },
+            {
+                tense: "Complaint Letter",
+                context: "You are making a formal request in a complaint.",
+                question: "I would appreciate it if you _____ replace the damaged item as soon as possible.",
+                options: ["can", "will", "could", "are"],
+                correct: 2,
+                explanation: "Setelah 'I would appreciate it if you', pakai 'could' + V1 sebagai permintaan yang sopan.",
+                formula: "Polite request: I would appreciate it if you could + V1"
+            },
+            {
+                tense: "Complaint Letter",
+                context: "You are stating what you will do next.",
+                question: "If the problem is not solved by the end of this month, I _____ my contract.",
+                options: ["cancel", "will cancel", "would have cancelled", "cancelled"],
                 correct: 1,
-                explanation: "'Will be' indicates future availability with certainty.",
-                formula: "Future availability: will be + available"
+                explanation: "First conditional: if + present simple ('is not solved'), lalu Simple Future di klausa hasil: will cancel.",
+                formula: "If + present simple, will + V1"
             },
-
-            // Complaint Letters (7 questions)
             {
                 tense: "Complaint Letter",
-                context: "You are writing to complain about a faulty product.",
-                question: "I am writing to express my dissatisfaction with a product I _____ last month.",
-                options: ["purchase", "purchased", "have purchased", "was purchasing"],
+                context: "You are describing the effect of the problem.",
+                question: "Because of this delay, I _____ to postpone my business trip last Friday.",
+                options: ["have", "had", "have had", "am having"],
                 correct: 1,
-                explanation: "Past simple for a completed action at a specific past time.",
-                formula: "Past action: past simple + time marker"
+                explanation: "'Last Friday' menandakan Simple Past: had to postpone.",
+                formula: "Past necessity: had to + V1"
             },
-            {
-                tense: "Complaint Letter",
-                context: "You are describing an ongoing problem.",
-                question: "The product _____ properly since I bought it.",
-                options: ["doesn't work", "didn't work", "hasn't worked", "isn't working"],
-                correct: 2,
-                explanation: "Present perfect for a situation that started in the past and continues.",
-                formula: "Ongoing problem: hasn't/haven't + V3 + since"
-            },
-            {
-                tense: "Complaint Letter",
-                context: "You tried to resolve the issue previously.",
-                question: "I _____ customer service three times, but the issue remains unresolved.",
-                options: ["contact", "contacted", "have contacted", "am contacting"],
-                correct: 2,
-                explanation: "Present perfect emphasizes repeated attempts with current relevance.",
-                formula: "Repeated attempts: have + V3 + number of times"
-            },
-            {
-                tense: "Complaint Letter",
-                context: "You are requesting a specific action.",
-                question: "I _____ like to request a full refund for this defective item.",
-                options: ["will", "would", "could", "should"],
-                correct: 1,
-                explanation: "'Would like' is polite but firm for making formal requests.",
-                formula: "Formal request: would like to + verb"
-            },
-            {
-                tense: "Complaint Letter",
-                context: "You are setting a deadline for response.",
-                question: "I expect to receive a response by Friday, or I _____ forced to take further action.",
-                options: ["am", "was", "will be", "would be"],
-                correct: 2,
-                explanation: "'Will be' indicates a consequence if conditions aren't met.",
-                formula: "Conditional warning: will be + V3"
-            },
-            {
-                tense: "Complaint Letter",
-                context: "You are describing the impact of the problem.",
-                question: "This issue _____ significant inconvenience to my family.",
-                options: ["causes", "caused", "has caused", "is causing"],
-                correct: 2,
-                explanation: "Present perfect shows the accumulated impact of the problem.",
-                formula: "Impact: has/have caused + noun"
-            },
-            {
-                tense: "Complaint Letter",
-                context: "You are concluding the letter.",
-                question: "I trust this matter _____ resolved promptly.",
-                options: ["is", "was", "will be", "has been"],
-                correct: 2,
-                explanation: "'Will be' expresses expectation of future resolution.",
-                formula: "Expectation: will be + V3"
-            },
-
             // Narrative Writing (8 questions)
             {
                 tense: "Narrative Writing",
                 context: "You are starting a short story.",
-                question: "It _____ a dark and stormy night when the stranger arrived.",
-                options: ["is", "was", "has been", "had been"],
+                question: "The village _____ quiet until the night the old well began to glow.",
+                options: ["is", "was", "has been", "will be"],
                 correct: 1,
-                explanation: "Past simple sets the scene for narrative writing.",
-                formula: "Setting the scene: It was..."
+                explanation: "Cerita naratif ditulis dalam Simple Past. 'The village' tunggal, jadi 'was'.",
+                formula: "Setting the scene: past simple"
             },
             {
                 tense: "Narrative Writing",
-                context: "You are describing background events before the main action.",
-                question: "She _____ for hours before she finally found the hidden door.",
-                options: ["searched", "was searching", "had been searching", "has been searching"],
-                correct: 2,
-                explanation: "Past perfect continuous shows duration before another past event.",
-                formula: "Background action: had been + V-ing"
-            },
-            {
-                tense: "Narrative Writing",
-                context: "You are describing two simultaneous past actions.",
-                question: "While the children _____, their parents prepared dinner.",
-                options: ["play", "played", "were playing", "had played"],
-                correct: 2,
-                explanation: "Past continuous for actions happening at the same time in the past.",
+                context: "You are describing two actions happening at the same time in the past.",
+                question: "While Maya _____ the dishes, her brother was secretly eating the cake.",
+                options: ["was washing", "washed", "washes", "has washed"],
+                correct: 0,
+                explanation: "Dua aksi yang berlangsung bersamaan di masa lalu sama-sama memakai Past Continuous: was washing.",
                 formula: "Simultaneous actions: While + was/were + V-ing"
             },
             {
                 tense: "Narrative Writing",
-                context: "You are describing an earlier event in a flashback.",
-                question: "He suddenly remembered that he _____ the door unlocked.",
-                options: ["leaves", "left", "had left", "was leaving"],
+                context: "You are describing an action interrupted by another.",
+                question: "We _____ along the beach when we heard someone shouting for help.",
+                options: ["walked", "walk", "were walking", "have walked"],
                 correct: 2,
-                explanation: "Past perfect for events that happened before the main narrative.",
-                formula: "Flashback: had + V3"
-            },
-            {
-                tense: "Narrative Writing",
-                context: "You are building suspense in your story.",
-                question: "Something _____ in the darkness. She held her breath.",
-                options: ["moves", "moved", "was moving", "had moved"],
-                correct: 2,
-                explanation: "Past continuous creates atmosphere and suspense.",
-                formula: "Creating suspense: was/were + V-ing"
-            },
-            {
-                tense: "Narrative Writing",
-                context: "You are describing a sudden action that interrupts another.",
-                question: "She _____ peacefully when a loud noise woke her up.",
-                options: ["sleeps", "slept", "was sleeping", "had slept"],
-                correct: 2,
-                explanation: "Past continuous for an ongoing action interrupted by another.",
+                explanation: "Aksi panjang yang terpotong kejadian singkat ('when we heard') memakai Past Continuous: were walking.",
                 formula: "Interrupted action: was/were + V-ing + when + past simple"
             },
             {
                 tense: "Narrative Writing",
-                context: "You are writing the climax of your story.",
-                question: "At that moment, everything _____. The truth was finally revealed.",
-                options: ["changes", "changed", "was changing", "had changed"],
+                context: "You are showing that one event happened before another.",
+                question: "When the police arrived, the robbers _____ already _____.",
+                options: ["have/escaped", "had/escaped", "were/escaping", "did/escape"],
                 correct: 1,
-                explanation: "Past simple for the main events in narrative climax.",
+                explanation: "Perampok kabur sebelum polisi tiba, jadi aksi yang lebih dulu memakai Past Perfect: had already escaped.",
+                formula: "Earlier past action: had + V3"
+            },
+            {
+                tense: "Narrative Writing",
+                context: "You are describing a sequence of main events.",
+                question: "He opened the box, _____ a deep breath, and looked inside.",
+                options: ["takes", "has taken", "was taken", "took"],
+                correct: 3,
+                explanation: "Urutan kejadian utama dalam cerita memakai Simple Past, sejajar dengan 'opened' dan 'looked': took.",
                 formula: "Main events: past simple"
             },
             {
                 tense: "Narrative Writing",
-                context: "You are ending your story.",
-                question: "And from that day on, she _____ forgot the lesson she had learned.",
-                options: ["doesn't", "didn't", "never", "never"],
+                context: "You are explaining why a character was tired.",
+                question: "Rafi was exhausted because he _____ through the jungle for six hours.",
+                options: ["walks", "has been walking", "had been walking", "is walking"],
                 correct: 2,
-                explanation: "'Never' with past simple emphasizes the lasting impact.",
-                formula: "Ending: never + past simple"
+                explanation: "Aktivitas panjang ('for six hours') sebelum keadaan di masa lalu ('was exhausted') memakai Past Perfect Continuous.",
+                formula: "Duration before a past point: had been + V-ing"
             },
-
+            {
+                tense: "Narrative Writing",
+                context: "You are reporting what a character said earlier.",
+                question: "She told me that she _____ the man before.",
+                options: ["has never seen", "had never seen", "never sees", "is never seeing"],
+                correct: 1,
+                explanation: "Pengalaman sebelum titik di masa lalu ('told me ... before') memakai Past Perfect: had never seen.",
+                formula: "Before a past point: had + V3"
+            },
+            {
+                tense: "Narrative Writing",
+                context: "You are ending the story.",
+                question: "From that day on, the children _____ played near the river again.",
+                options: ["never", "didn't", "haven't", "weren't"],
+                correct: 0,
+                explanation: "'Never' + past simple (played) menekankan perubahan yang bertahan sejak hari itu. 'Didn't' tidak bisa diikuti V2.",
+                formula: "Lasting change: never + past simple"
+            },
             // Descriptive Writing (7 questions)
             {
                 tense: "Descriptive Writing",
-                context: "You are writing a restaurant review.",
-                question: "The restaurant _____ a cozy atmosphere with dim lighting.",
-                options: ["have", "has", "is having", "had"],
-                correct: 1,
-                explanation: "Present simple describes permanent characteristics.",
-                formula: "Describing features: has/have + noun"
+                context: "You are describing your favorite café.",
+                question: "The café _____ on a quiet street near the old train station.",
+                options: ["is located", "located", "is locating", "locates"],
+                correct: 0,
+                explanation: "Lokasi tetap ditulis dengan present simple pasif: is located.",
+                formula: "Location: am/is/are + located"
             },
             {
                 tense: "Descriptive Writing",
-                context: "You are describing your experience at a hotel.",
-                question: "The staff _____ incredibly helpful during our stay.",
-                options: ["is", "was", "were", "has been"],
-                correct: 2,
-                explanation: "Past simple describes experience during a completed stay.",
-                formula: "Past experience: was/were + adjective"
-            },
-            {
-                tense: "Descriptive Writing",
-                context: "You are writing a product review.",
-                question: "This laptop _____ fast and has excellent battery life.",
-                options: ["run", "runs", "is running", "ran"],
-                correct: 1,
-                explanation: "Present simple for describing product characteristics.",
+                context: "You are reviewing a smartphone.",
+                question: "The camera _____ sharp photos even in low light.",
+                options: ["take", "taken", "is taking", "takes"],
+                correct: 3,
+                explanation: "Ciri produk memakai present simple. 'The camera' tunggal, jadi takes.",
                 formula: "Product features: present simple"
             },
             {
                 tense: "Descriptive Writing",
-                context: "You are describing a place you visited.",
-                question: "As I _____ through the forest, I noticed the beautiful wildflowers.",
-                options: ["walk", "walked", "was walking", "have walked"],
-                correct: 2,
-                explanation: "Past continuous sets the scene for a description.",
+                context: "You are describing a scene from a past trip.",
+                question: "When we reached the top, the clouds _____ slowly below us.",
+                options: ["were moving", "move", "are moving", "have moved"],
+                correct: 0,
+                explanation: "Deskripsi suasana yang sedang berlangsung saat kejadian di masa lalu memakai Past Continuous: were moving.",
                 formula: "Setting description: was/were + V-ing"
             },
             {
                 tense: "Descriptive Writing",
-                context: "You are recommending a book.",
-                question: "I highly recommend this book. It _____ one of the best I've ever read.",
-                options: ["is", "was", "has been", "will be"],
-                correct: 0,
-                explanation: "Present simple for current recommendations and opinions.",
-                formula: "Recommendations: present simple"
+                context: "You are describing a traditional market.",
+                question: "Every morning, the market _____ full of sellers offering fresh vegetables and fish.",
+                options: ["are", "has", "was being", "is"],
+                correct: 3,
+                explanation: "Kebiasaan setiap pagi memakai present simple. 'The market' tunggal, jadi 'is'.",
+                formula: "Routine description: present simple"
             },
             {
                 tense: "Descriptive Writing",
-                context: "You are describing a scene in detail.",
-                question: "The sun _____ slowly behind the mountains, painting the sky orange.",
-                options: ["sets", "set", "was setting", "has set"],
-                correct: 2,
-                explanation: "Past continuous creates vivid, dynamic descriptions.",
-                formula: "Vivid description: was/were + V-ing"
-            },
-            {
-                tense: "Descriptive Writing",
-                context: "You are writing about your hometown.",
-                question: "My hometown _____ for its beautiful beaches and friendly people.",
-                options: ["knows", "is known", "was known", "has known"],
+                context: "You are describing your hometown.",
+                question: "Bukittinggi _____ by green hills and deep valleys.",
+                options: ["surrounds", "is surrounded", "surrounded", "is surrounding"],
                 correct: 1,
-                explanation: "Present simple passive for describing what something is famous for.",
-                formula: "Fame/reputation: is known for..."
+                explanation: "Kota tidak 'mengelilingi' bukit, tapi dikelilingi, jadi present simple pasif: is surrounded.",
+                formula: "Description: am/is/are + V3 (passive)"
+            },
+            {
+                tense: "Descriptive Writing",
+                context: "You are describing a past holiday.",
+                question: "The beach _____ clean, and the water was crystal clear.",
+                options: ["is", "has been", "was", "were"],
+                correct: 2,
+                explanation: "Pengalaman liburan yang sudah lewat memakai past simple, sejajar dengan 'was crystal clear'. 'The beach' tunggal, jadi 'was'.",
+                formula: "Past experience: was/were + adjective"
+            },
+            {
+                tense: "Descriptive Writing",
+                context: "You are describing a person you know.",
+                question: "My grandmother _____ long silver hair and always wears a batik scarf.",
+                options: ["have", "is having", "has", "had"],
+                correct: 2,
+                explanation: "Ciri fisik yang permanen memakai present simple, sejajar dengan 'wears'. Subjek tunggal, jadi 'has'. 'Have' (punya) tidak dipakai dalam bentuk continuous.",
+                formula: "Describing people: present simple"
             }
         ];
 
-        const STORAGE_KEY = 'quiz3_progress';
+        const STORAGE_KEY = 'quiz3_progress_v2';
         let currentQuestion = 0;
         let score = 0;
         let userAnswers = [];
